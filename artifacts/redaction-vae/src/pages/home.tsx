@@ -21,6 +21,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Card, CardContent } from "@/components/ui/card";
+import ContactForm from "@/components/ContactForm";
 
 // Import images
 import heroImg from "../assets/images/hero.png";
@@ -62,15 +63,25 @@ export default function Home() {
             <a href="#comment-ca-marche" className="text-foreground/70 hover:text-primary transition-colors">Démarche</a>
             <a href="#temoignages" className="text-foreground/70 hover:text-primary transition-colors">Témoignages</a>
             <a href="#faq" className="text-foreground/70 hover:text-primary transition-colors">FAQ</a>
+            <a href="#contact" className="text-foreground/70 hover:text-primary transition-colors">Contact</a>
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
-            <Button variant="ghost" className="font-medium text-foreground/80 hover:text-foreground">
-              Se connecter
-            </Button>
-            <Button className="font-semibold shadow-md shadow-primary/20 rounded-full px-6">
-              Diagnostic gratuit
-            </Button>
+            <a href="tel:+33661956495" className="flex items-center gap-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
+              <span className="inline-block w-5 h-5 rounded-full overflow-hidden shrink-0 shadow-sm border border-border/30">
+                <svg viewBox="0 0 640 480" className="w-full h-full">
+                  <path fill="#fff" d="M0 0h640v480H0z"/>
+                  <path fill="#002395" d="M0 0h213.3v480H0z"/>
+                  <path fill="#ed2939" d="M426.7 0H640v480H426.7z"/>
+                </svg>
+              </span>
+              <span>+33 6 61 95 64 95</span>
+            </a>
+            <a href="#contact">
+              <Button className="font-semibold shadow-md shadow-primary/20 rounded-full px-6">
+                Diagnostic gratuit
+              </Button>
+            </a>
           </div>
           
           <Button variant="ghost" size="icon" className="md:hidden" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -81,6 +92,40 @@ export default function Home() {
             </div>
           </Button>
         </div>
+
+        {/* Mobile menu */}
+        <AnimatePresence>
+          {isMenuOpen && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              className="md:hidden border-t border-border/40 bg-background/95 backdrop-blur-md overflow-hidden"
+            >
+              <nav className="flex flex-col px-4 py-4 gap-3 text-sm font-medium">
+                <a href="#le-concept" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Le concept</a>
+                <a href="#pourquoi-nous" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Pourquoi nous ?</a>
+                <a href="#comment-ca-marche" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Démarche</a>
+                <a href="#temoignages" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Témoignages</a>
+                <a href="#faq" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">FAQ</a>
+                <a href="#contact" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Contact</a>
+                <div className="border-t border-border/30 pt-3 flex items-center gap-2">
+                  <span className="inline-block w-5 h-5 rounded-full overflow-hidden shrink-0 shadow-sm border border-border/30">
+                    <svg viewBox="0 0 640 480" className="w-full h-full">
+                      <path fill="#fff" d="M0 0h640v480H0z"/>
+                      <path fill="#002395" d="M0 0h213.3v480H0z"/>
+                      <path fill="#ed2939" d="M426.7 0H640v480H426.7z"/>
+                    </svg>
+                  </span>
+                  <a href="tel:+33661956495" className="text-foreground/80 hover:text-primary">+33 6 61 95 64 95</a>
+                </div>
+                <a href="#contact" onClick={() => setIsMenuOpen(false)} className="mt-2">
+                  <Button className="w-full rounded-full font-semibold">Diagnostic gratuit</Button>
+                </a>
+              </nav>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </header>
 
       <main className="flex-1">
@@ -417,6 +462,90 @@ export default function Home() {
             </Accordion>
           </div>
         </section>
+
+        {/* Contact Section */}
+        <section id="contact" className="py-24 bg-white relative">
+          <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_bottom_left,var(--color-primary)_0%,transparent_40%)] opacity-[0.05]"></div>
+          <div className="container mx-auto px-4 md:px-6 relative z-10">
+            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+              <div className="max-w-md">
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6 }}
+                >
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6 border border-primary/20">
+                    <Award className="w-4 h-4" />
+                    <span>Diagnostic gratuit</span>
+                  </div>
+                  <h2 className="text-3xl md:text-4xl font-bold mb-6">Parlez-nous de votre projet</h2>
+                  <p className="text-lg text-secondary mb-10 leading-relaxed">
+                    Remplissez ce formulaire pour obtenir un diagnostic gratuit et un devis personnalisé. Notre équipe vous rappelle sous 24h.
+                  </p>
+
+                  <div className="space-y-6">
+                    <div className="flex items-center gap-4">
+                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+                        <span className="inline-block w-6 h-6 rounded-full overflow-hidden shadow-sm border border-border/30">
+                          <svg viewBox="0 0 640 480" className="w-full h-full">
+                            <path fill="#fff" d="M0 0h640v480H0z"/>
+                            <path fill="#002395" d="M0 0h213.3v480H0z"/>
+                            <path fill="#ed2939" d="M426.7 0H640v480H426.7z"/>
+                          </svg>
+                        </span>
+                      </div>
+                      <div>
+                        <p className="font-semibold text-sm text-muted-foreground">Téléphone</p>
+                        <a href="tel:+33661956495" className="font-bold text-lg text-foreground hover:text-primary transition-colors">
+                          +33 6 61 95 64 95
+                        </a>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-4">
+                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
+                          <rect width="20" height="16" x="2" y="4" rx="2"/>
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="font-semibold text-sm text-muted-foreground">Email</p>
+                        <a href="mailto:redaction@redacteurmemoire.com" className="font-bold text-lg text-foreground hover:text-primary transition-colors">
+                          redaction@redacteurmemoire.com
+                        </a>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-4">
+                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
+                          <circle cx="12" cy="12" r="10"/>
+                          <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="font-semibold text-sm text-muted-foreground">Délai de réponse</p>
+                        <p className="font-bold text-lg text-foreground">Sous 24h ouvrées</p>
+                      </div>
+                    </div>
+                  </div>
+                </motion.div>
+              </div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6, delay: 0.15 }}
+                className="bg-muted/30 rounded-3xl p-6 md:p-10 border border-border/50"
+              >
+                <ContactForm />
+              </motion.div>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* Footer */}
@@ -433,9 +562,20 @@ export default function Home() {
               <p className="text-muted/70 max-w-sm mb-6 leading-relaxed">
                 L'expert de la rédaction de Livret 2 pour les professionnels exigeants. Sécurisez l'obtention de votre diplôme.
               </p>
-              <div className="text-muted font-medium">
-                <p>contact@redactionvae.fr</p>
-                <p>01 88 24 35 67</p>
+              <div className="text-muted font-medium space-y-2">
+                <a href="mailto:redaction@redacteurmemoire.com" className="block hover:text-primary transition-colors">
+                  redaction@redacteurmemoire.com
+                </a>
+                <div className="flex items-center gap-2">
+                  <span className="inline-block w-4 h-4 rounded-full overflow-hidden shadow-sm border border-white/20">
+                    <svg viewBox="0 0 640 480" className="w-full h-full">
+                      <path fill="#fff" d="M0 0h640v480H0z"/>
+                      <path fill="#002395" d="M0 0h213.3v480H0z"/>
+                      <path fill="#ed2939" d="M426.7 0H640v480H426.7z"/>
+                    </svg>
+                  </span>
+                  <a href="tel:+33661956495" className="hover:text-primary transition-colors">+33 6 61 95 64 95</a>
+                </div>
               </div>
             </div>
             
