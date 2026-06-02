@@ -30,3 +30,39 @@ id = "z1ErAwdspfentSK-kXJhs"
 uri = "file://attached_assets/generated_images/professional_portrait_of_a_fab7.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "R-2fUM4BAt-Wyb0VhoJzZ"
+uri = "file://artifacts/redaction-vae/public/hero-expert.png"
+type = "image"
+title = "hero expert portrait"
+
+[[generated]]
+id = "xKFiieH0A0iY8-0kNUybx"
+uri = "file://artifacts/redaction-vae/public/desk-work.png"
+type = "image"
+title = "desk work laptop"
+
+[[generated]]
+id = "TdlDCSX91lHG8HOl4xa2K"
+uri = "file://artifacts/redaction-vae/public/success-diploma.png"
+type = "image"
+title = "success diploma woman"
+
+[[generated]]
+id = "wBJkfahJGqzZyTq6mGZDi"
+uri = "file://artifacts/redaction-vae/public/testimonial-sophie.png"
+type = "image"
+title = "testimonial sophie"
+
+[[generated]]
+id = "qY-DRR8cG7eN7vIHZFmcY"
+uri = "file://artifacts/redaction-vae/public/testimonial-marc.png"
+type = "image"
+title = "testimonial marc"
+
+[[generated]]
+id = "JpMhEalVqTgcRQN61unq8"
+uri = "file://artifacts/redaction-vae/public/testimonial-claire.png"
+type = "image"
+title = "testimonial claire"
