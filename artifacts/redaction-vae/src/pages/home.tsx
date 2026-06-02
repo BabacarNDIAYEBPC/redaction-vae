@@ -133,8 +133,8 @@ export default function Home() {
               <div className="relative">
                 <div className="rounded-3xl overflow-hidden shadow-2xl shadow-primary/10 border-4 border-white ring-1 ring-border/20">
                   <img 
-                    src="/hero-expert.png" 
-                    alt="Expert rédacteur VAE au travail — Cabinet RédactionVAE" 
+                    src="/expert-portrait.jpg" 
+                    alt="Fondateur RédactionVAE — expert en rédaction de Livret 2" 
                     className="object-cover w-full h-[480px] md:h-[560px] object-top"
                   />
                 </div>
@@ -211,7 +211,7 @@ export default function Home() {
                 <div className="relative">
                   <div className="w-56 h-72 rounded-3xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-border/30">
                     <img 
-                      src="/expert-portrait.png" 
+                      src="/expert-portrait.jpg" 
                       alt="Expert fondateur de RédactionVAE — accompagnement VAE professionnel" 
                       className="w-full h-full object-cover"
                     />
