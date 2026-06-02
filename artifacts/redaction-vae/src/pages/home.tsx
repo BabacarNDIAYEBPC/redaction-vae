@@ -48,22 +48,19 @@ export default function Home() {
   return (
     <div className="min-h-[100dvh] flex flex-col bg-background selection:bg-primary/20">
       {/* Header */}
-      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-md">
+      <header className="w-full bg-background">
         <div className="container mx-auto px-4 md:px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-lg shadow-primary/20">
+            <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
               <PenTool className="w-5 h-5 text-primary-foreground" />
             </div>
             <span className="font-bold text-xl tracking-tight text-foreground">RédactionVAE</span>
           </div>
           
-          <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
-            <a href="#le-concept" className="text-foreground/70 hover:text-primary transition-colors">Le concept</a>
-            <a href="#pourquoi-nous" className="text-foreground/70 hover:text-primary transition-colors">Pourquoi nous ?</a>
-            <a href="#comment-ca-marche" className="text-foreground/70 hover:text-primary transition-colors">Démarche</a>
-            <a href="#temoignages" className="text-foreground/70 hover:text-primary transition-colors">Témoignages</a>
-            <a href="#faq" className="text-foreground/70 hover:text-primary transition-colors">FAQ</a>
-            <a href="#contact" className="text-foreground/70 hover:text-primary transition-colors">Contact</a>
+          <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-foreground/60">
+            <a href="#le-concept" className="hover:text-foreground transition-colors">Expertise</a>
+            <a href="#pourquoi-nous" className="hover:text-foreground transition-colors">Honoraires</a>
+            <a href="#comment-ca-marche" className="hover:text-foreground transition-colors">Garanties</a>
           </nav>
 
           <div className="hidden md:flex items-center gap-4">
@@ -78,8 +75,8 @@ export default function Home() {
               <span>+33 6 61 95 64 95</span>
             </a>
             <a href="#contact">
-              <Button className="font-semibold shadow-md shadow-primary/20 rounded-full px-6">
-                Diagnostic gratuit
+              <Button className="font-semibold rounded-full px-6 h-10 bg-primary hover:bg-primary/90 text-primary-foreground">
+                Devis Confidentiel
               </Button>
             </a>
           </div>
@@ -100,12 +97,12 @@ export default function Home() {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
-              className="md:hidden border-t border-border/40 bg-background/95 backdrop-blur-md overflow-hidden"
+              className="md:hidden border-t border-border/40 bg-background/95 overflow-hidden"
             >
               <nav className="flex flex-col px-4 py-4 gap-3 text-sm font-medium">
-                <a href="#le-concept" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Le concept</a>
-                <a href="#pourquoi-nous" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Pourquoi nous ?</a>
-                <a href="#comment-ca-marche" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Démarche</a>
+                <a href="#le-concept" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Expertise</a>
+                <a href="#pourquoi-nous" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Honoraires</a>
+                <a href="#comment-ca-marche" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Garanties</a>
                 <a href="#temoignages" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Témoignages</a>
                 <a href="#faq" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">FAQ</a>
                 <a href="#contact" onClick={() => setIsMenuOpen(false)} className="text-foreground/70 hover:text-primary py-2 transition-colors">Contact</a>
@@ -120,7 +117,7 @@ export default function Home() {
                   <a href="tel:+33661956495" className="text-foreground/80 hover:text-primary">+33 6 61 95 64 95</a>
                 </div>
                 <a href="#contact" onClick={() => setIsMenuOpen(false)} className="mt-2">
-                  <Button className="w-full rounded-full font-semibold">Diagnostic gratuit</Button>
+                  <Button className="w-full rounded-full font-semibold">Devis Confidentiel</Button>
                 </a>
               </nav>
             </motion.div>
@@ -130,70 +127,80 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 md:pt-32 md:pb-48 overflow-hidden">
-          <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_top_right,var(--color-primary)_0%,transparent_40%)] opacity-[0.05]"></div>
+        <section className="relative pt-8 pb-16 md:pt-12 md:pb-24 overflow-hidden bg-background">
           <div className="container mx-auto px-4 md:px-6 relative z-10">
-            <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               <motion.div 
-                className="max-w-2xl"
+                className="max-w-xl"
                 initial="initial"
                 animate="animate"
                 variants={staggerContainer}
               >
-                <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6 border border-primary/20">
-                  <Award className="w-4 h-4" />
-                  <span>Expertise certifiée</span>
+                <motion.div 
+                  variants={fadeIn} 
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-8 border border-primary/20"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                  </svg>
+                  <span>Confidentialité Absolue Garantie</span>
                 </motion.div>
-                <motion.h1 variants={fadeIn} className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground leading-[1.1] mb-6">
-                  Transformez votre <span className="text-primary relative whitespace-nowrap">expérience<span className="absolute -bottom-2 left-0 w-full h-1 bg-primary/30 rounded-full"></span></span> en diplôme reconnu.
+                <motion.h1 
+                  variants={fadeIn} 
+                  className="text-4xl md:text-5xl font-bold tracking-tight text-foreground leading-[1.15] mb-6"
+                >
+                  L'excellence académique,<br />
+                  <span className="text-primary italic font-serif">sur mesure.</span>
                 </motion.h1>
-                <motion.p variants={fadeIn} className="text-xl text-secondary mb-8 leading-relaxed max-w-xl">
-                  Vous avez l'expertise, nous avons la plume. Confiez la rédaction de votre Livret 2 à des experts VAE et obtenez votre diplôme sans retourner sur les bancs de l'école.
+                <motion.p 
+                  variants={fadeIn} 
+                  className="text-base text-foreground/60 mb-10 leading-relaxed max-w-lg"
+                >
+                  Confiez la rédaction de votre VAE à un cabinet d'experts. Nous transformons votre expérience en un livrable prestigieux, digne des plus hauts standards de votre jury.
                 </motion.p>
                 <motion.div variants={fadeIn} className="flex flex-col sm:flex-row gap-4">
-                  <Button size="lg" className="rounded-full text-base font-semibold px-8 h-14 shadow-xl shadow-primary/25">
-                    Prendre rendez-vous <ArrowRight className="ml-2 w-5 h-5" />
-                  </Button>
-                  <Button size="lg" variant="outline" className="rounded-full text-base font-semibold px-8 h-14 border-2">
-                    Découvrir la méthode
-                  </Button>
-                </motion.div>
-                <motion.div variants={fadeIn} className="mt-10 flex items-center gap-4 text-sm text-secondary font-medium">
-                  <div className="flex -space-x-2">
-                    {[1, 2, 3, 4].map((i) => (
-                      <div key={i} className="w-8 h-8 rounded-full border-2 border-background bg-muted flex items-center justify-center overflow-hidden">
-                        <div className="w-full h-full bg-primary/20" />
-                      </div>
-                    ))}
-                  </div>
-                  <p>Rejoint par plus de <strong className="text-foreground">500 professionnels</strong> cette année.</p>
+                  <a href="#contact">
+                    <Button 
+                      size="lg" 
+                      className="rounded-lg text-base font-semibold px-7 h-12 bg-primary hover:bg-primary/90 text-primary-foreground"
+                    >
+                      Demander une consultation
+                    </Button>
+                  </a>
+                  <a href="#comment-ca-marche">
+                    <Button 
+                      size="lg" 
+                      variant="outline" 
+                      className="rounded-lg text-base font-semibold px-7 h-12 border-foreground/20 hover:bg-foreground/5 hover:text-foreground"
+                    >
+                      Découvrir notre approche
+                    </Button>
+                  </a>
                 </motion.div>
               </motion.div>
               
               <motion.div 
-                initial={{ opacity: 0, scale: 0.95 }}
+                initial={{ opacity: 0, scale: 0.98 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="relative mx-auto w-full max-w-[500px] lg:max-w-none"
+                className="relative mx-auto w-full max-w-[540px] lg:max-w-none"
               >
-                <div className="aspect-[4/5] rounded-[2rem] overflow-hidden relative shadow-2xl">
+                <div className="rounded-xl overflow-hidden relative shadow-lg bg-foreground/5">
                   <img 
-                    src={heroImg} 
-                    alt="Professionnelle confiante" 
+                    src="/desk-hero.png" 
+                    alt="Bureau d'expert académique" 
                     className="object-cover w-full h-full"
                   />
-                  <div className="absolute inset-0 rounded-[2rem] ring-1 ring-inset ring-black/10"></div>
                 </div>
                 {/* Floating badge */}
-                <div className="absolute -bottom-6 -left-6 md:-left-12 bg-card rounded-2xl p-5 shadow-xl border border-border/50 backdrop-blur-sm">
-                  <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center">
-                      <CheckCircle2 className="w-6 h-6 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="text-sm font-semibold text-foreground">Taux de réussite</p>
-                      <p className="text-2xl font-bold text-primary">98%</p>
-                    </div>
+                <div className="absolute -bottom-4 left-4 md:left-8 bg-white rounded-lg p-3 shadow-lg border border-border/30 flex items-center gap-3">
+                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
+                    <CheckCircle2 className="w-4 h-4 text-primary" />
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-foreground">Validation garantie</p>
+                    <p className="text-xs text-muted-foreground">Suivi jusqu'au bout</p>
                   </div>
                 </div>
               </motion.div>
@@ -202,45 +209,45 @@ export default function Home() {
         </section>
 
         {/* What is VAE Section */}
-        <section id="le-concept" className="py-24 bg-white relative">
+        <section id="le-concept" className="py-20 bg-white relative">
           <div className="container mx-auto px-4 md:px-6">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">La VAE, c'est quoi exactement ?</h2>
-              <p className="text-lg text-secondary">
+            <div className="text-center max-w-3xl mx-auto mb-14">
+              <h2 className="text-3xl md:text-4xl font-bold mb-5">La VAE, c'est quoi exactement ?</h2>
+              <p className="text-base text-secondary leading-relaxed">
                 La Validation des Acquis de l'Expérience est un droit individuel qui permet à toute personne de faire valider les acquis de son expérience professionnelle pour obtenir un diplôme.
               </p>
             </div>
             
-            <div className="grid md:grid-cols-3 gap-8">
-              <Card className="bg-background border-none shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <Clock className="w-7 h-7 text-primary" />
+            <div className="grid md:grid-cols-3 gap-6">
+              <Card className="bg-background border border-border/40 shadow-none hover:shadow-md transition-shadow duration-300 rounded-xl">
+                <CardContent className="p-6">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5">
+                    <Clock className="w-6 h-6 text-primary" />
                   </div>
-                  <h3 className="text-xl font-bold mb-4">1 an minimum</h3>
-                  <p className="text-secondary leading-relaxed">
+                  <h3 className="text-lg font-bold mb-3">1 an minimum</h3>
+                  <p className="text-secondary text-sm leading-relaxed">
                     Il suffit d'une seule année d'expérience (salariée, non salariée ou bénévole) en lien direct avec le diplôme visé pour être éligible.
                   </p>
                 </CardContent>
               </Card>
-              <Card className="bg-background border-none shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <GraduationCap className="w-7 h-7 text-primary" />
+              <Card className="bg-background border border-border/40 shadow-none hover:shadow-md transition-shadow duration-300 rounded-xl">
+                <CardContent className="p-6">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5">
+                    <GraduationCap className="w-6 h-6 text-primary" />
                   </div>
-                  <h3 className="text-xl font-bold mb-4">Même valeur</h3>
-                  <p className="text-secondary leading-relaxed">
+                  <h3 className="text-lg font-bold mb-3">Même valeur</h3>
+                  <p className="text-secondary text-sm leading-relaxed">
                     Le diplôme obtenu par la VAE a exactement la même valeur juridique que s'il avait été obtenu par la formation initiale ou continue.
                   </p>
                 </CardContent>
               </Card>
-              <Card className="bg-background border-none shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <Award className="w-7 h-7 text-primary" />
+              <Card className="bg-background border border-border/40 shadow-none hover:shadow-md transition-shadow duration-300 rounded-xl">
+                <CardContent className="p-6">
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-5">
+                    <Award className="w-6 h-6 text-primary" />
                   </div>
-                  <h3 className="text-xl font-bold mb-4">Tous niveaux</h3>
-                  <p className="text-secondary leading-relaxed">
+                  <h3 className="text-lg font-bold mb-3">Tous niveaux</h3>
+                  <p className="text-secondary text-sm leading-relaxed">
                     Du CAP au Master (Bac+5), en passant par les BTS, BUT, Licences et Titres Professionnels (RNCP). Tous les secteurs sont concernés.
                   </p>
                 </CardContent>
@@ -250,7 +257,7 @@ export default function Home() {
         </section>
 
         {/* The Problem Section */}
-        <section id="pourquoi-nous" className="py-24 bg-muted/30">
+        <section id="pourquoi-nous" className="py-20 bg-muted/30">
           <div className="container mx-auto px-4 md:px-6">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <div className="order-2 lg:order-1 relative">
@@ -296,7 +303,7 @@ export default function Home() {
         </section>
 
         {/* How it works */}
-        <section id="comment-ca-marche" className="py-24 bg-white">
+        <section id="comment-ca-marche" className="py-20 bg-white">
           <div className="container mx-auto px-4 md:px-6">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Un accompagnement sur-mesure en 4 étapes</h2>
@@ -341,7 +348,7 @@ export default function Home() {
         </section>
 
         {/* Testimonials */}
-        <section id="temoignages" className="py-24 bg-muted/30">
+        <section id="temoignages" className="py-20 bg-muted/30">
           <div className="container mx-auto px-4 md:px-6">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Ils ont transformé leur carrière</h2>
@@ -395,9 +402,9 @@ export default function Home() {
         </section>
 
         {/* Consultation Image break */}
-        <section className="py-24 bg-white">
+        <section className="py-20 bg-white">
           <div className="container mx-auto px-4 md:px-6">
-            <div className="rounded-[3rem] overflow-hidden relative shadow-2xl h-[400px] md:h-[600px]">
+            <div className="rounded-xl overflow-hidden relative shadow-xl h-[350px] md:h-[500px]">
               <img 
                 src={consultationImg} 
                 alt="Consultation professionnelle" 
@@ -406,13 +413,15 @@ export default function Home() {
               <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
               <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
                 <div className="max-w-2xl text-white">
-                  <h2 className="text-3xl md:text-5xl font-bold mb-6">Prêt à valoriser votre expertise ?</h2>
-                  <p className="text-lg md:text-xl text-white/90 mb-8">
+                  <h2 className="text-3xl md:text-4xl font-bold mb-5">Prêt à valoriser votre expertise ?</h2>
+                  <p className="text-base md:text-lg text-white/90 mb-8">
                     Ne laissez pas la complexité administrative freiner votre évolution professionnelle.
                   </p>
-                  <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-full px-8 h-14 font-bold text-lg shadow-xl">
-                    Demander une évaluation gratuite
-                  </Button>
+                  <a href="#contact">
+                    <Button size="lg" className="bg-white text-primary hover:bg-white/90 rounded-lg px-8 h-12 font-bold text-base shadow-xl">
+                      Demander une évaluation gratuite
+                    </Button>
+                  </a>
                 </div>
               </div>
             </div>
@@ -420,7 +429,7 @@ export default function Home() {
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="py-24 bg-muted/30">
+        <section id="faq" className="py-20 bg-muted/30">
           <div className="container mx-auto px-4 md:px-6 max-w-3xl">
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Questions fréquentes</h2>
@@ -464,7 +473,7 @@ export default function Home() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-24 bg-white relative">
+        <section id="contact" className="py-20 bg-white relative">
           <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_bottom_left,var(--color-primary)_0%,transparent_40%)] opacity-[0.05]"></div>
           <div className="container mx-auto px-4 md:px-6 relative z-10">
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
@@ -547,6 +556,19 @@ export default function Home() {
           </div>
         </section>
       </main>
+
+      {/* WhatsApp Float Button */}
+      <a
+        href="https://wa.me/33661956495"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+        aria-label="Contacter sur WhatsApp"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+      </a>
 
       {/* Footer */}
       <footer className="bg-foreground text-background py-16">

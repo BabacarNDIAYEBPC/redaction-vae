@@ -18,3 +18,9 @@ id = "D2y8UyGCJC_ag41uP9wN9"
 uri = "file://artifacts/redaction-vae/src/assets/images/writing.png"
 type = "image"
 title = "professional writing at desk"
+
+[[generated]]
+id = "bILleDX40VU89-nsIP8-T"
+uri = "file://attached_assets/generated_images/a_professional_workspace_desk_8d9d.png"
+type = "image"
+title = "generated_image"
