@@ -13,6 +13,7 @@ interface LayoutProps {
 const navLinks = [
   { href: "/", label: "Accueil" },
   { href: "/articles", label: "Articles" },
+  { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -192,6 +193,7 @@ export default function Layout({ children, title, description }: LayoutProps) {
               <h4 className="font-bold mb-6 text-sm uppercase tracking-wider">Ressources</h4>
               <ul className="space-y-4 text-muted/70 text-sm">
                 <li><Link href="/articles" className="hover:text-primary transition-colors">Articles & Guides</Link></li>
+                <li><Link href="/faq" className="hover:text-primary transition-colors">FAQ</Link></li>
                 <li><Link href="/contact" className="hover:text-primary transition-colors">Demander un devis</Link></li>
                 <li><a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Rédacteur Mémoire</a></li>
                 <li><a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Rédaction TFE Infirmier</a></li>

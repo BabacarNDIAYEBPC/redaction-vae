@@ -5,56 +5,7 @@ import { BookOpen, ArrowRight, Tag, Clock, Search } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Layout from "@/components/Layout";
 
-const articles = [
-  {
-    slug: "redaction-livret-2",
-    title: "Rédaction du Livret 2 VAE : Le guide complet pour obtenir votre diplôme",
-    excerpt: "Le Livret 2 constitue le pilier central de votre démarche VAE. Cette pièce maîtresse, exigeant une présentation rigoureuse de 50 à 100 pages, requiert une méthodologie précise et une maîtrise du langage académique. Découvrez comment structurer vos compétences, valider vos acquis auprès du jury et maximiser vos chances de validation avec notre approche éprouvée.",
-    readTime: "12 min",
-    category: "Guide pratique",
-    keywords: ["rédaction livret 2", "livret 2 VAE", "structure livret 2", "compétences VAE", "jury VAE"],
-  },
-  {
-    slug: "accompagnement-vae",
-    title: "Accompagnement VAE : Pourquoi faire appel à un rédacteur professionnel ?",
-    excerpt: "La Validation des Acquis de l'Expérience représente une opportunité exceptionnelle, mais son déroulement demeure complexe. Un rédacteur spécialisé vous apporte une expertise pointue, une structure rigoureuse et une tranquillité d'esprit indispensable. Plongez dans les bénéfices concrets d'un accompagnement professionnel pour sécuriser votre obtention.",
-    readTime: "10 min",
-    category: "Expertise",
-    keywords: ["accompagnement VAE", "rédacteur VAE", "aide VAE", "cabinet VAE", "expert VAE"],
-  },
-  {
-    slug: "validation-acquis-experience",
-    title: "Validation des Acquis de l'Expérience : Droit, processus et financements",
-    excerpt: "Instituée par la loi de 2002, la VAE constitue un droit individuel fondamental permettant à tout professionnel de faire reconnaître son expérience. De l'éligibilité aux financements disponibles (CPF, OPCO, Pôle Emploi), explorez chaque facetette de cette démarche transformative qui a déjà permis à des millions de Français d'accéder à un diplôme.",
-    readTime: "15 min",
-    category: "Législation",
-    keywords: ["validation acquis expérience", "droit VAE", "financement VAE", "CPF VAE", "OPCO VAE"],
-  },
-  {
-    slug: "redaction-memoire-vae",
-    title: "Rédaction de mémoire VAE : Méthodologie et secrets d'une présentation gagnante",
-    excerpt: "Le mémoire VAE diffère fondamentalement d'un mémoire académique classique. Il s'agit d'une introspection professionnelle structurée, où chaque expérience doit être traduite en compétences certifiables. Maîtrisez les codes du jury, les attendus du référentiel et les techniques de rédaction qui font la différence entre un dossier moyen et un dossier exceptionnel.",
-    readTime: "14 min",
-    category: "Méthodologie",
-    keywords: ["rédaction mémoire VAE", "mémoire VAE", "référentiel VAE", "compétences certifiables", "présentation jury"],
-  },
-  {
-    slug: "devis-redaction-vae",
-    title: "Devis rédaction VAE : Comprendre les tarifs et choisir votre prestataire",
-    excerpt: "Les tarifs de rédaction VAE varient considérablement selon le niveau du diplôme, la complexité du dossier et l'expérience du rédacteur. De 800 à 5 000 euros, décryptons les critères de tarification, les options de financement et les pièges à éviter pour sélectionner un prestataire compétent et transparent.",
-    readTime: "8 min",
-    category: "Conseils",
-    keywords: ["devis rédaction VAE", "prix rédaction VAE", "tarif rédacteur VAE", "coût VAE", "financement VAE"],
-  },
-  {
-    slug: "cabinet-vae",
-    title: "Choisir un cabinet VAE : Critères essentiels et questions à poser",
-    excerpt: "Le choix de votre cabinet d'accompagnement VAE conditionne directement la qualité de votre dossier et vos chances de validation. Découvrez les indicateurs de confiance, les certifications à vérifier, les garanties à exiger et les questions déterminantes à poser avant de signer un contrat avec un prestataire.",
-    readTime: "9 min",
-    category: "Conseils",
-    keywords: ["cabinet VAE", "choisir cabinet VAE", "prestataire VAE", "garantie VAE", "expert VAE"],
-  },
-];
+import { articles } from "@/data/articles-list";
 
 export default function Articles() {
   return (

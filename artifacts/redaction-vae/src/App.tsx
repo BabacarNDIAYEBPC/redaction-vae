@@ -6,6 +6,8 @@ import Home from "@/pages/home";
 import Contact from "@/pages/contact";
 import Articles from "@/pages/articles";
 import ArticleDetail from "@/pages/article-detail";
+import FAQ from "@/pages/faq";
+import VillePage from "@/pages/ville";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -17,6 +19,8 @@ function Router() {
       <Route path="/contact" component={Contact} />
       <Route path="/articles" component={Articles} />
       <Route path="/articles/:slug" component={ArticleDetail} />
+      <Route path="/faq" component={FAQ} />
+      <Route path="/ville/:ville" component={VillePage} />
       <Route component={NotFound} />
     </Switch>
   );
