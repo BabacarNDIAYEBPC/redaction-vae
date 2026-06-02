@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "rdok8oV9r1Bjv4YWDrk51"
+uri = "file://artifacts/redaction-vae/src/assets/images/hero.png"
+type = "image"
+title = "professional woman looking confident"
+
+[[generated]]
+id = "WNNK83pWK0VfsgxOS9O3l"
+uri = "file://artifacts/redaction-vae/src/assets/images/consultation.png"
+type = "image"
+title = "warm professional consultation meeting"
+
+[[generated]]
+id = "D2y8UyGCJC_ag41uP9wN9"
+uri = "file://artifacts/redaction-vae/src/assets/images/writing.png"
+type = "image"
+title = "professional writing at desk"
