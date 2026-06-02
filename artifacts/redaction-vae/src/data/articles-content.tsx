@@ -9,6 +9,1037 @@ export const articleDataNew: Record<string, {
   content: React.ReactNode;
   keywords: string[];
 }> = {
+  "redaction-livret-2": {
+    title: "Rédaction du Livret 2 VAE : Le guide complet pour obtenir votre diplôme",
+    category: "Guide pratique",
+    readTime: "25 min",
+    keywords: ["rédaction livret 2", "livret 2 VAE", "structure livret 2", "compétences VAE", "jury VAE", "méthode STAR"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Le Livret 2 constitue le pilier central de votre démarche VAE. Cette pièce maîtresse, exigeant une présentation rigoureuse de 50 à 100 pages, requiert une méthodologie précise et une maîtrise du langage académique. Découvrez comment structurer vos compétences, valider vos acquis auprès du jury et maximiser vos chances de validation avec notre approche éprouvée.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">La structure fondamentale du Livret 2</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Un Livret 2 réussi se décompose généralement en plusieurs parties analytiques : la présentation de votre parcours, la description de votre environnement de travail, et surtout, l'analyse détaillée de vos situations professionnelles. Chaque partie doit démontrer une compétence spécifique attendue par le référentiel du diplôme.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">L'analyse réflexive : Le secret de la validation</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Le jury n'attend pas un simple catalogue de vos tâches. Il veut comprendre comment vous analysez votre pratique. Pourquoi avez-vous pris cette décision ? Quelles étaient les alternatives ? Quel a été l'impact sur l'organisation ? C'est cette capacité de recul qui prouve votre expertise de niveau cadre ou technicien supérieur.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Réussir la rédaction de son Livret 2</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien de situations professionnelles faut-il décrire ?</h3>
+            <p className="text-secondary">En général, 3 à 4 situations très détaillées et analytiques valent mieux que 10 descriptions superficielles. Choisissez des situations qui couvrent le plus grand nombre de blocs de compétences du référentiel.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment utiliser la méthode STAR dans le Livret 2 ?</h3>
+            <p className="text-secondary">La méthode STAR (Situation, Tâche, Action, Résultat) est idéale pour structurer votre récit. Elle permet de donner un cadre clair à vos expériences tout en facilitant la lecture pour le jury.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel style rédactionnel adopter ?</h3>
+            <p className="text-secondary">Utilisez un vocabulaire professionnel précis et le "Je". Évitez le langage trop familier ou, à l'inverse, trop ampoulé. Soyez factuel, précis et analytique.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les incontournables du Livret 2</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Adéquation totale avec le référentiel RNCP</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Analyse des situations (le "pourquoi")</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Utilisation du vocabulaire technique</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Preuves et annexes numérotées</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Mise en page soignée et professionnelle</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Zéro faute d'orthographe</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Un accompagnement décisif</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "Bloquée à 10 pages pendant deux mois, je n'arrivais pas à structurer ma pensée. L'accompagnement m'a permis de débloquer mes situations et d'utiliser enfin les bons mots. Mon dossier final de 75 pages a été salué par le jury pour sa grande clarté analytique."
+          <footer className="mt-2 font-bold text-foreground">— Claire M., Responsable Marketing (VAE Master 2)</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Besoin d'aide pour votre Livret 2 ?</h2>
+          <p className="text-lg mb-8 opacity-90">Nos rédacteurs experts vous aident à transformer votre expérience en un dossier de validation irréprochable.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Obtenir un devis de rédaction
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "accompagnement-vae": {
+    title: "Accompagnement VAE : Pourquoi faire appel à un rédacteur professionnel ?",
+    category: "Expertise",
+    readTime: "20 min",
+    keywords: ["accompagnement VAE", "rédacteur VAE", "aide rédaction VAE", "expert VAE", "réussite VAE"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          La Validation des Acquis de l'Expérience représente une opportunité exceptionnelle, mais son déroulement demeure complexe. Un rédacteur spécialisé vous apporte une expertise pointue, une structure rigoureuse et une tranquillité d'esprit indispensable. Plongez dans les bénéfices concrets d'un accompagnement professionnel pour sécuriser votre obtention.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Le rôle crucial de l'accompagnateur VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          L'accompagnateur n'est pas seulement un correcteur d'orthographe. C'est un miroir qui vous aide à faire émerger vos compétences. Par un questionnement précis, il vous amène à identifier les savoir-faire que vous mobilisez quotidiennement sans même vous en rendre compte.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Sécuriser le cadre méthodologique</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Chaque certificateur a ses propres attentes et codes. L'expert VAE connaît ces particularités et vous évite les hors-sujets fatals. Il garantit que votre dossier respecte scrupuleusement le <Link href="/articles/choisir-diplome-vae"><span className="text-primary hover:underline cursor-pointer">référentiel du diplôme</span></Link>.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Pourquoi choisir l'accompagnement ?</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">L'accompagnement est-il obligatoire ?</h3>
+            <p className="text-secondary">Non, il n'est pas obligatoire mais vivement conseillé. Les statistiques montrent que le taux de réussite double lorsqu'un candidat bénéficie d'une aide professionnelle structurée.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je utiliser mon CPF pour financer l'aide ?</h3>
+            <p className="text-secondary">Oui, la majorité des prestations d'accompagnement VAE sont éligibles au compte personnel de formation (CPF), permettant souvent une prise en charge à 100%.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien d'heures dure un accompagnement type ?</h3>
+            <p className="text-secondary">Un accompagnement complet oscille généralement entre 15 et 24 heures de rendez-vous individuels, réparties sur toute la durée de rédaction du Livret 2.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Tableau : Seul vs Accompagné</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Aspect</th>
+                <th className="border border-primary/20 p-3 text-left">Candidat Libre</th>
+                <th className="border border-primary/20 p-3 text-left">Avec Accompagnateur</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Taux de réussite</td>
+                <td className="border border-primary/20 p-3">Environ 45%</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">Plus de 90%</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Temps de rédaction</td>
+                <td className="border border-primary/20 p-3">12 - 18 mois</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">6 - 9 mois</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Soutenance orale</td>
+                <td className="border border-primary/20 p-3">Stress élevé</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">Préparation sereine</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Mettez toutes les chances de votre côté</h2>
+          <p className="text-lg mb-8 opacity-90">Bénéficiez de l'expertise de nos rédacteurs seniors pour obtenir votre diplôme du premier coup.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander un diagnostic gratuit
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "validation-acquis-experience": {
+    title: "Validation des Acquis de l'Expérience : Droit, processus et financements",
+    category: "Législation",
+    readTime: "22 min",
+    keywords: ["droit VAE", "processus VAE", "financement VAE", "France VAE", "réforme 2023"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Instituée par la loi de 2002, la VAE constitue un droit individuel fondamental permettant à tout professionnel de faire reconnaître son expérience. De l'éligibilité aux financements disponibles (CPF, OPCO, Pôle Emploi), explorez chaque facette de cette démarche transformative qui a déjà permis à des millions de Français d'accéder à un diplôme.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Le cadre légal de la VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          La VAE est inscrite dans le Code du Travail. Elle permet d'obtenir un diplôme, un titre à finalité professionnelle ou un certificat de qualification professionnelle, à condition d'avoir exercé une activité d'au moins un an en rapport direct avec le diplôme visé.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">La réforme "France VAE" de 2023</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Depuis 2023, le système se simplifie avec la création de "France VAE". Les délais sont raccourcis, l'accompagnement est renforcé dès le dépôt du Livret 1, et le nombre de diplômes accessibles via un portail unique augmente régulièrement.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Tout savoir sur le droit à la VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">La VAE est-elle possible pour les retraités ou les bénévoles ?</h3>
+            <p className="text-secondary">Oui, toute personne, quel que soit son statut (salarié, indépendant, demandeur d'emploi, bénévole), peut entamer une VAE si elle justifie de l'expérience requise.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on faire plusieurs VAE en même temps ?</h3>
+            <p className="text-secondary">Non, vous ne pouvez déposer qu'un seul dossier de recevabilité pour un même diplôme par année civile, et au maximum trois dossiers pour des diplômes différents la même année.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">L'employeur peut-il refuser une VAE ?</h3>
+            <p className="text-secondary">Si la VAE se déroule en dehors du temps de travail, l'accord n'est pas nécessaire. Si elle a lieu sur le temps de travail, l'employeur peut reporter la demande, mais pas la refuser indéfiniment.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les 5 étapes du processus</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>1. Information :</strong> Conseil en Évolution Professionnelle (CEP)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>2. Recevabilité :</strong> Dépôt du Livret 1</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>3. Rédaction :</strong> Élaboration du Livret 2 (Dossier de validation)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>4. Jury :</strong> Entretien et mise en situation</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>5. Validation :</strong> Totale, partielle ou refus</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Faites valoir vos droits</h2>
+          <p className="text-lg mb-8 opacity-90">Découvrez comment financer votre projet et obtenir votre diplôme grâce à notre expertise législative.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Vérifier mon éligibilité et mes financements
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "redaction-memoire-vae": {
+    title: "Rédaction de mémoire VAE : Méthodologie et secrets d'une présentation gagnante",
+    category: "Méthodologie",
+    readTime: "24 min",
+    keywords: ["mémoire VAE", "rédaction mémoire", "méthodologie VAE", "référentiel diplôme", "analyse pratique"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Le mémoire VAE diffère fondamentalement d'un mémoire académique classique. Il s'agit d'une introspection professionnelle structurée, où chaque expérience doit être traduite en compétences certifiables. Maîtrisez les codes du jury, les attendus du référentiel et les techniques de rédaction qui font la différence entre un dossier moyen et un dossier exceptionnel.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">La spécificité du "Mémoire" en VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          En VAE, le mémoire (souvent appelé Livret 2) n'est pas une recherche théorique, mais une démonstration de savoir-faire. Vous ne parlez pas de ce que les autres ont écrit, mais de ce que vous avez réalisé, analysé et théorisé à partir de votre propre terrain professionnel.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Traduire l'expérience en compétences</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Le plus grand défi est de s'abstraire du "faire" pour arriver au "savoir". Ne dites pas "j'ai vendu", mais "j'ai mis en place une stratégie commerciale adaptée au marché X en mobilisant les outils Y". Cette abstraction est ce que le jury appelle la "posture réflexive".
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Méthodologie de rédaction</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment structurer les chapitres du mémoire ?</h3>
+            <p className="text-secondary">La structure doit calquer les blocs de compétences du diplôme. Chaque chapitre doit répondre à un ou plusieurs domaines d'activités décrits dans le référentiel RNCP.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Faut-il citer des auteurs ou des théories ?</h3>
+            <p className="text-secondary">Oui, surtout pour les niveaux Master (Bac+5). Montrer que vous connaissez les modèles théoriques sous-jacents à votre pratique renforce considérablement votre crédibilité aux yeux du jury.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelle importance accorder aux annexes ?</h3>
+            <p className="text-secondary">Les annexes sont vos preuves. Elles doivent être sélectionnées avec soin : un rapport, une facture, un organigramme, une photo. Elles ne doivent pas être un simple "remplissage", mais illustrer vos propos.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Une présentation gagnante</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Sommaire détaillé et paginé</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Introduction posant les enjeux</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Transitions entre chaque partie</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Conclusion ouvrant sur l'avenir</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Bibliographie et index des annexes</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Style sobre et professionnel</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Optimisez votre mémoire</h2>
+          <p className="text-lg mb-8 opacity-90">Confiez la relecture et la mise en forme de votre mémoire à nos experts méthodologues.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander une relecture experte
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "devis-redaction-vae": {
+    title: "Devis rédaction VAE : Comprendre les tarifs et choisir votre prestataire",
+    category: "Conseils",
+    readTime: "18 min",
+    keywords: ["devis VAE", "tarif rédaction VAE", "prix accompagnement VAE", "coût VAE", "prestataire VAE"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Les tarifs de rédaction VAE varient considérablement selon le niveau du diplôme, la complexité du dossier et l'expérience du rédacteur. De 800 à 5 000 euros, décryptons les critères de tarification, les options de financement et les pièges à éviter pour sélectionner un prestataire compétent et transparent.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Pourquoi de telles différences de prix ?</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Un devis VAE dépend de trois facteurs : le nombre d'heures d'accompagnement, l'expertise du consultant (un Master 2 BTP n'a pas le même coût qu'un généraliste) et les services inclus (aide au Livret 1, jury blanc, mise en page).
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Attention aux offres "low-cost"</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          La rédaction d'un Livret 2 est un travail de haute volée. Une offre trop basse cache souvent un manque d'expertise ou un simple "modèle" pré-rempli qui sera détecté par le jury. Un investissement sérieux est gage de validation totale.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Budget et Financement</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Que doit contenir un devis transparent ?</h3>
+            <p className="text-secondary">Il doit détailler le nombre d'entretiens, le volume horaire, les outils mis à disposition (plateforme, modèles), et surtout le reste à charge après financements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelles aides mobiliser pour payer mon devis ?</h3>
+            <p className="text-secondary">Le CPF est le premier levier. Pour les demandeurs d'emploi, l'Aide Individuelle à la Formation (AIF) ou le Chèque VAE sont possibles. Les salariés peuvent solliciter leur OPCO.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Existe-t-il des facilités de paiement ?</h3>
+            <p className="text-secondary">La plupart des cabinets sérieux proposent un paiement en 3 ou 4 fois sans frais si vous financez une partie de votre poche.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Tableau : Comparatif des formules type</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Formule</th>
+                <th className="border border-primary/20 p-3 text-left">Contenu</th>
+                <th className="border border-primary/20 p-3 text-left">Budget moyen</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Essentielle</td>
+                <td className="border border-primary/20 p-3">Accompagnement Livret 2 uniquement</td>
+                <td className="border border-primary/20 p-3">1500€ - 2500€</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Sérénité</td>
+                <td className="border border-primary/20 p-3">Livret 1 + Livret 2 + Jury Blanc</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">2500€ - 4000€</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Premium</td>
+                <td className="border border-primary/20 p-3">Accompagnement Master/Ingénieur + Coaching Oral</td>
+                <td className="border border-primary/20 p-3">4000€+</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Obtenez un devis sur-mesure</h2>
+          <p className="text-lg mb-8 opacity-90">Nos tarifs sont clairs, transparents et adaptés à votre budget et à vos droits CPF.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander mon devis personnalisé sous 24h
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "cabinet-vae": {
+    title: "Choisir un cabinet VAE : Critères essentiels et questions à poser",
+    category: "Conseils",
+    readTime: "18 min",
+    keywords: ["cabinet VAE", "choisir cabinet VAE", "expert VAE", "accompagnement VAE", "cabinet spécialisé"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Le choix de votre cabinet d'accompagnement VAE conditionne directement la qualité de votre dossier et vos chances de validation. Découvrez les indicateurs de confiance, les certifications à vérifier, les garanties à exiger et les questions déterminantes à poser avant de signer un contrat avec un prestataire.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Les indicateurs de qualité d'un cabinet VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Un cabinet sérieux doit afficher clairement son taux de réussite et ses certifications (Qualiopi est indispensable pour le financement CPF). Mais au-delà des chiffres, c'est l'expertise sectorielle qui prime. Si vous visez un diplôme social, assurez-vous que le cabinet dispose de consultants issus de ce secteur.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">L'importance du feeling avec votre consultant</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Vous allez passer de nombreuses heures à échanger sur votre vie professionnelle. Il est crucial d'avoir un consultant avec qui vous vous sentez à l'aise, qui sait vous écouter mais aussi vous bousculer pour aller chercher la substantifique moelle de votre expérience.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Bien choisir son prestataire</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelles questions poser lors du premier entretien ?</h3>
+            <p className="text-secondary">"Combien de candidats avez-vous accompagnés pour ce diplôme spécifique ?", "Quelle est votre méthodologie ?", "Que se passe-t-il en cas de validation partielle ?" sont des questions clés.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Vaut-il mieux un cabinet local ou à distance ?</h3>
+            <p className="text-secondary">Peu importe. Aujourd'hui, l'accompagnement à distance (visio) est tout aussi efficace et permet souvent d'accéder à de meilleurs experts, sans être limité par la géographie.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment vérifier la réputation d'un cabinet ?</h3>
+            <p className="text-secondary">Consultez les avis Google (vérifiés), demandez à échanger avec d'anciens candidats si possible, et vérifiez l'ancienneté du cabinet sur les registres officiels.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : L'importance d'un cabinet réactif</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "J'avais commencé avec un grand organisme national où j'étais un numéro. En changeant pour un cabinet à taille humaine spécialisé en Management, j'ai enfin eu un interlocuteur qui comprenait mes enjeux de direction. Cela a tout changé pour la qualité de mon Livret 2."
+          <footer className="mt-2 font-bold text-foreground">— Marc L., Directeur Financier</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Pourquoi nous choisir ?</h2>
+          <p className="text-lg mb-8 opacity-90">Expertise sectorielle, accompagnement personnalisé et taux de validation totale exceptionnel. Testez notre réactivité dès maintenant.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Échanger avec un consultant expert
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "livret-1-recevabilite": {
+    title: "Le Livret 1 VAE : Réussir l'étape cruciale de la recevabilité",
+    category: "Guide pratique",
+    readTime: "15 min",
+    keywords: ["livret 1 VAE", "recevabilité VAE", "éligibilité VAE", "CERFA VAE", "dossier administratif"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Avant d'entamer la rédaction de votre expérience, vous devez franchir l'étape du Livret 1. Ce dossier administratif valide votre éligibilité légale et conditionne la suite de votre parcours. Apprenez à préparer vos justificatifs et à présenter votre parcours de manière à obtenir un avis favorable immédiat.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Le formulaire CERFA : Socle de votre recevabilité</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Le Livret 1 est principalement constitué du formulaire CERFA 12818. Il doit être complété avec une précision chirurgicale. Une erreur de date ou d'intitulé de poste peut entraîner un rejet administratif inutile.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Prouver ses activités</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Il ne suffit pas de lister vos expériences, il faut les prouver par des documents officiels : certificats de travail, bulletins de salaire (le premier et le dernier de chaque période), attestations de bénévolat, etc.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Réussir son Livret 1</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien de temps prend la réponse de recevabilité ?</h3>
+            <p className="text-secondary">Le certificateur a légalement deux mois pour vous répondre. Passé ce délai, le silence vaut acceptation (décision implicite de recevabilité).</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on m'aider pour le Livret 1 ?</h3>
+            <p className="text-secondary">Oui, un accompagnateur peut vous aider à sélectionner les justificatifs les plus pertinents et à bien formuler vos activités pour qu'elles "matchent" avec le diplôme.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">La recevabilité est-elle payante ?</h3>
+            <p className="text-secondary">L'examen du dossier par le certificateur peut être payant (frais de dossier). Ces frais sont souvent pris en charge par le CPF ou les OPCO.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les pièces indispensables</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> CERFA complété et signé</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> CV détaillé et actualisé</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Pièce d'identité (CNI ou Passeport)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Certificats de travail ou contrats</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Bulletins de salaire significatifs</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Dernier diplôme obtenu</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Garantissez votre recevabilité</h2>
+          <p className="text-lg mb-8 opacity-90">Ne perdez pas de temps avec un dossier incomplet. Nous vous aidons à constituer un Livret 1 parfait pour un accord immédiat.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Aide au montage de mon dossier
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "entretien-jury-vae": {
+    title: "Entretien avec le jury VAE : Comment convaincre et valider son diplôme",
+    category: "Préparation",
+    readTime: "22 min",
+    keywords: ["jury VAE", "entretien VAE", "oral VAE", "préparation oral VAE", "convaincre jury"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          L'oral est l'ultime étape de votre parcours VAE. C'est le moment de démontrer oralement que vous possédez les compétences décrites dans votre Livret 2. Découvrez les questions types des jurés, les erreurs de posture à éviter et nos conseils pour une communication percutante et professionnelle.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Le déroulement de l'entretien</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          L'entretien dure généralement entre 45 minutes et une heure. Il débute par votre présentation (10-15 minutes), suivie d'un échange avec le jury. Ce n'est pas un examen scolaire, mais une discussion entre professionnels.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">La posture du candidat : Se positionner en pair</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Vous ne devez pas être dans l'attente d'une note, mais dans la défense de votre expertise. Adressez-vous au jury comme à des collègues ou à une direction. Utilisez le jargon métier avec précision et assurance.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Réussir son oral</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelles sont les questions les plus fréquentes ?</h3>
+            <p className="text-secondary">"Pourquoi avoir choisi cette méthodologie ?", "Quelles sont les limites de votre action ?", "Comment voyez-vous l'évolution de votre métier ?" sont des classiques.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment gérer son stress le jour J ?</h3>
+            <p className="text-secondary">La clé est la préparation. Plus vous aurez répété votre présentation et anticipé les questions, plus vous serez serein. Les simulations de jury blanc sont indispensables.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Que se passe-t-il après l'entretien ?</h3>
+            <p className="text-secondary">Le jury délibère et vous recevez la notification de décision par courrier quelques semaines plus tard : validation totale, partielle ou refus.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Préparation de l'oral</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Présentation de 10 min parfaitement rodée</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Maîtrise parfaite du contenu de mon Livret 2</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Anticipation des questions critiques</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Tenue professionnelle adaptée au métier</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Veille sectorielle actualisée</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Prêt pour le grand oral ?</h2>
+          <p className="text-lg mb-8 opacity-90">Nos experts organisent des jurys blancs en conditions réelles pour vous garantir une réussite totale.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Réserver ma simulation de jury
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "vae-management-strategie": {
+    title: "VAE Management : Valoriser son expérience de dirigeant pour un Master ou MBA",
+    category: "Expertise",
+    readTime: "23 min",
+    keywords: ["VAE Management", "VAE Master 2", "VAE MBA", "cadre dirigeant VAE", "compétences stratégiques"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Les cadres et dirigeants peuvent obtenir un diplôme de haut niveau via la VAE. Cette démarche exige une capacité d'analyse stratégique et une prise de recul sur ses fonctions de pilotage. Nous vous guidons dans la traduction de vos décisions complexes en compétences académiques de niveau Master ou MBA.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Les attendus du niveau Master/MBA en VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Pour un diplôme de niveau 7 (Master), le jury n'évalue plus seulement votre savoir-faire technique, mais votre capacité à diriger une organisation, à piloter des budgets complexes et à mener une vision stratégique.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">La posture de dirigeant dans le Livret 2</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Votre rédaction doit refléter votre capacité à analyser l'environnement macro-économique, à gérer les risques et à conduire le changement. C'est un exercice de haute volée rédactionnelle.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Management et VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on obtenir un MBA par la VAE ?</h3>
+            <p className="text-secondary">Oui, de nombreuses écoles de commerce et universités proposent des MBA accessibles par la VAE. La démonstration doit porter sur votre dimension internationale et stratégique.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment valoriser l'encadrement d'équipes ?</h3>
+            <p className="text-secondary">Il ne s'agit pas de dire combien de personnes vous gérez, mais comment vous gérez les compétences, les conflits et la motivation au service de la performance.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel est le profil type pour une VAE Master Management ?</h3>
+            <p className="text-secondary">Généralement, des cadres ayant au moins 5 à 10 ans d'expérience en management de projet, de service ou de direction générale.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Tableau : Les 4 piliers du management stratégique</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Pilier</th>
+                <th className="border border-primary/20 p-3 text-left">Compétences attendues</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Pilotage Stratégique</td>
+                <td className="border border-primary/20 p-3">Vision long terme, SWOT, Business Plan</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Gestion Financière</td>
+                <td className="border border-primary/20 p-3">P&L, Budgets, Analyse de rentabilité</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Management RH</td>
+                <td className="border border-primary/20 p-3">GPEC, Climat social, Leadership</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Innovation / Changement</td>
+                <td className="border border-primary/20 p-3">Digitalisation, Agilité, RSE</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Prenez de la hauteur</h2>
+          <p className="text-lg mb-8 opacity-90">Nos consultants spécialisés "Haut de Bilan" vous accompagnent dans l'obtention de votre Master ou MBA.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Diagnostic confidentiel de mon parcours
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "vae-sante-social": {
+    title: "VAE dans le secteur Santé et Social : Spécificités et accompagnement dédié",
+    category: "Sectoriel",
+    readTime: "21 min",
+    keywords: ["VAE Social", "VAE Santé", "DEES VAE", "CAFERUIS VAE", "DEASS VAE"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Les diplômes du secteur social (DEES, DEASS, CAFERUIS) et de la santé (IDE, Cadre de santé) sont très prisés en VAE. Ils requièrent une éthique rigoureuse et une analyse clinique fine de la pratique. Découvrez comment rédiger un livret qui respecte les référentiels métiers exigeants de ces professions réglementées.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Les enjeux de la VAE Santé & Social</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Dans ces secteurs, le jury est particulièrement attentif à la relation d'aide, à l'éthique professionnelle et au respect des cadres réglementaires. La rédaction du Livret 2 doit démontrer une véritable expertise clinique ou éducative.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">L'analyse de situation clinique/sociale</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Vous devez être capable de décortiquer une prise en charge complexe : Quel était le besoin de l'usager ? Quel cadre légal s'appliquait ? Comment avez-vous collaboré avec l'équipe pluridisciplinaire ? Quel a été l'impact pour la personne ?
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : VAE Santé et Social</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on obtenir le diplôme d'État d'Infirmier par VAE ?</h3>
+            <p className="text-secondary">La VAE pour le diplôme d'IDE est complexe et ne permet généralement qu'une validation partielle. Une période de formation complémentaire en IFSI est souvent nécessaire.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Qu'est-ce que le CAFERUIS en VAE ?</h3>
+            <p className="text-secondary">C'est le diplôme de référence pour les cadres du social. La VAE exige de démontrer des compétences en pilotage d'action, gestion d'équipe et de budget dans le cadre de l'action sociale.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelle est la place de l'éthique dans le dossier ?</h3>
+            <p className="text-secondary">Cruciale. Le jury doit sentir votre positionnement éthique dans chaque situation décrite. C'est le fil rouge de votre démonstration professionnelle.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les incontournables du social/santé</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Respect strict de la déontologie</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Analyse clinique des situations</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Maîtrise des lois sectorielles (2002-2, etc.)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Travail en équipe pluriprofessionnelle</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Positionnement en tant que futur diplômé</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Secteur Social & Santé : Relevez le défi</h2>
+          <p className="text-lg mb-8 opacity-90">Nos consultants experts du secteur social vous accompagnent pour réussir vos diplômes d'État (DEES, CAFERUIS...).</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander un devis sectoriel
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "financement-cpf-vae": {
+    title: "Utiliser son CPF pour financer son accompagnement VAE en 2024",
+    category: "Financement",
+    readTime: "15 min",
+    keywords: ["CPF VAE", "financer VAE", "MonCompteFormation VAE", "budget VAE", "CPF 2024"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Le Compte Personnel de Formation est le levier principal pour financer votre démarche VAE. Depuis les dernières réformes, les modalités ont évolué vers une simplification du parcours VAE. Découvrez comment mobiliser vos droits et quelles sont les démarches administratives pour une prise en charge intégrale.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Le CPF : Votre allié pour la VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Chaque salarié ou demandeur d'emploi cumule des euros sur son compte CPF chaque année. Pour la VAE, ces fonds peuvent couvrir la totalité de l'accompagnement, incluant la préparation au Livret 2 et à l'oral.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Comment mobiliser son CPF ?</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          La démarche se fait sur le site officiel MonCompteFormation. Vous choisissez votre prestataire (qui doit être certifié Qualiopi), validez le dossier, et le financement est déclenché automatiquement sans avance de frais.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : CPF et Financement</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Mon employeur doit-il donner son accord ?</h3>
+            <p className="text-secondary">Seulement si vous effectuez l'accompagnement sur votre temps de travail. En dehors du temps de travail, vous êtes totalement libre d'utiliser votre CPF.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Que se passe-t-il si mon solde CPF est insuffisant ?</h3>
+            <p className="text-secondary">Vous pouvez compléter par un paiement personnel (par carte bancaire sur le site) ou solliciter un abondement de votre employeur ou de France Travail.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">La VAE inversée est-elle finançable par le CPF ?</h3>
+            <p className="text-secondary">Oui, les nouvelles modalités de VAE plus rapides et simplifiées s'inscrivent parfaitement dans les critères de prise en charge du CPF.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Mobilisation CPF étape par étape</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Connexion à MonCompteFormation via FranceConnect+</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Recherche de la formation "Accompagnement VAE"</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Sélection de notre cabinet certifié</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Validation de la demande de financement</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Début de l'accompagnement sous 15 jours</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Financement CPF Facilité</h2>
+          <p className="text-lg mb-8 opacity-90">Nous vous guidons pas à pas dans la mobilisation de vos droits pour une prise en charge sereine.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Aide à la mobilisation de mon CPF
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "vae-partielle-reussite": {
+    title: "Validation partielle : Comment valider les modules manquants avec succès",
+    category: "Conseils",
+    readTime: "18 min",
+    keywords: ["validation partielle VAE", "blocs de compétences", "réussir sa VAE", "préconisations jury", "modules manquants"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Une validation partielle n'est pas un échec, c'est une étape vers le succès final. Vous disposez de plusieurs solutions pour obtenir les blocs de compétences restants : formation complémentaire ou nouveau passage devant le jury. Apprenez à analyser les retours du jury pour transformer cet essai en réussite totale.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Comprendre la décision du jury</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Si le jury ne vous accorde qu'une validation partielle, il doit motiver sa décision et formuler des préconisations. Celles-ci vous indiquent précisément quelles compétences manquent et comment les acquérir.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Les solutions pour valider le reste</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Deux voies s'offrent à vous : effectuer une formation courte ciblée sur les modules manquants, ou acquérir une nouvelle expérience professionnelle sur ces points et représenter un dossier complémentaire au jury plus tard.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Validation Partielle</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien de temps sont valables les modules acquis ?</h3>
+            <p className="text-secondary">Depuis la loi de 2016, les blocs de compétences acquis par VAE le sont de manière définitive. Vous n'avez plus de limite de temps pour valider le reste du diplôme.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je changer de certificateur pour finir ma VAE ?</h3>
+            <p className="text-secondary">C'est complexe car chaque certificateur a ses propres critères. Il est fortement conseillé de rester avec le même organisme pour valider les modules restants.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Le financement est-il à nouveau possible ?</h3>
+            <p className="text-secondary">Oui, vous pouvez à nouveau mobiliser votre CPF pour financer un accompagnement complémentaire ou la formation spécifique préconisée par le jury.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Rebondir après une validation partielle</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Demander le compte-rendu détaillé du jury</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Analyser les manques avec un accompagnateur</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Choisir entre formation et expérience complémentaire</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Établir un nouveau planning de validation</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Garder sa motivation intacte pour le succès final</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Finissez votre parcours en beauté</h2>
+          <p className="text-lg mb-8 opacity-90">Nous vous aidons à analyser les retours du jury et à mettre en place la stratégie gagnante pour valider vos derniers modules.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Transformer mon essai en réussite
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "reform-vae-2023": {
+    title: "Réforme VAE (Loi Marché du Travail) : Ce qui change pour vous",
+    category: "Législation",
+    readTime: "20 min",
+    keywords: ["réforme VAE 2023", "France VAE", "loi marché du travail", "nouvelle VAE", "simplification VAE"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          La réforme de 2023 bouleverse le paysage de la VAE pour la rendre plus accessible et plus rapide. Création de France VAE, simplification de la recevabilité et accompagnement dès le début du parcours : décryptage des nouvelles mesures qui facilitent votre accès au diplôme.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">France VAE : Le guichet unique</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          La grande nouveauté est la création d'un portail unique pour toutes vos démarches. Fini le labyrinthe administratif entre les différents certificateurs. France VAE centralise les informations et les procédures.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Un parcours plus rapide</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          L'objectif de la réforme est de ramener la durée moyenne d'une VAE à 6-8 mois, contre 12 mois auparavant. L'accompagnement commence plus tôt, et les justificatifs demandés sont simplifiés.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Comprendre la Réforme 2023</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Tous les diplômes sont-ils sur France VAE ?</h3>
+            <p className="text-secondary">Le déploiement est progressif. Actuellement, plus de 200 diplômes des secteurs de la santé, du social et de la grande distribution sont déjà intégrés.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Qu'est-ce que l'Architecte de Parcours ?</h3>
+            <p className="text-secondary">C'est un nouvel accompagnateur obligatoire qui vous aide à construire votre projet dès le début, avant même la recevabilité, pour maximiser vos chances de succès.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Les financements changent-ils ?</h3>
+            <p className="text-secondary">Oui, le financement est désormais centralisé et simplifié, avec une prise en charge facilitée de l'accompagnement et des frais annexes.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les bénéfices de la nouvelle VAE</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Moins de bureaucratie au départ</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Accompagnement renforcé dès le J-1</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Délais de traitement réduits</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Meilleure lisibilité du parcours</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Accès facilité pour les aidants familiaux</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Profitez de la nouvelle VAE</h2>
+          <p className="text-lg mb-8 opacity-90">Nous maîtrisons parfaitement les nouvelles règles de France VAE pour vous faire gagner du temps.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              S'informer sur la réforme 2024
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "redaction-vae-distance": {
+    title: "L'accompagnement VAE à distance : Efficacité et flexibilité",
+    category: "Expertise",
+    readTime: "15 min",
+    keywords: ["VAE à distance", "accompagnement en ligne", "rédacteur VAE ligne", "flexibilité VAE", "visio VAE"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Dans un monde de plus en plus numérique, l'accompagnement à distance s'impose comme une solution idéale pour les professionnels actifs. Bénéficiez d'une expertise de haut niveau sans contrainte géographique. Découvrez nos outils collaboratifs et notre méthodologie de suivi individualisé par visioconférence et outils partagés.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Les avantages du "Distanciel" en VAE</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          L'accompagnement à distance offre une flexibilité totale. Plus besoin de vous déplacer : les rendez-vous se font par visio (Zoom, Teams, Google Meet) aux horaires qui vous conviennent, même tard le soir ou le week-end.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Des outils collaboratifs performants</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Grâce au partage de documents en temps réel (Google Docs, Office 365), votre rédacteur expert peut annoter votre Livret 2 en direct, facilitant ainsi les itérations et la progression de votre dossier.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : VAE à distance</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">L'accompagnement à distance est-il aussi efficace qu'en présentiel ?</h3>
+            <p className="text-secondary">Oui, et parfois même plus. La concentration est souvent meilleure, et les outils numériques permettent un suivi plus régulier et réactif.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment se déroulent les rendez-vous ?</h3>
+            <p className="text-secondary">Comme en cabinet : nous échangeons sur vos situations professionnelles, analysons le référentiel et structurons votre rédaction ensemble, via écran partagé.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quels équipements sont nécessaires ?</h3>
+            <p className="text-secondary">Une simple connexion internet, une webcam et un ordinateur suffisent. Nous nous occupons du reste en vous fournissant les accès à nos outils sécurisés.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Réussir sa VAE en ligne</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Environnement calme pour les séances de visio</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Utilisation d'un outil de partage de documents</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Rigueur dans le planning de rendez-vous</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Communication régulière par email/chat</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Libérez-vous des contraintes</h2>
+          <p className="text-lg mb-8 opacity-90">Où que vous soyez en France ou à l'étranger, accédez à la meilleure expertise VAE en un clic.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Démarrer mon accompagnement à distance
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "analyse-pratique-vae": {
+    title: "L'analyse de la pratique : Le cœur de la démonstration en VAE",
+    category: "Méthodologie",
+    readTime: "22 min",
+    keywords: ["analyse de pratique VAE", "réflexivité VAE", "méthode STAR", "compétences VAE", "démonstration expertise"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Le jury n'attend pas un catalogue d'activités, mais une véritable analyse réflexive de votre travail. Apprenez à décomposer vos situations professionnelles pour en extraire la substantifique moelle de vos compétences. C'est cette capacité d'analyse qui prouvera que vous avez le niveau du diplôme visé.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Qu'est-ce que l'analyse de la pratique ?</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          L'analyse de la pratique consiste à expliquer non pas "ce que vous faites", mais "comment et pourquoi" vous le faites. C'est passer de l'action brute à la compréhension des mécanismes, des outils et des enjeux.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">La réflexivité : Se regarder agir</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          En VAE, vous êtes à la fois l'acteur et l'observateur de votre propre travail. Vous devez démontrer que vous êtes capable d'auto-évaluer vos actions, d'identifier vos réussites et d'analyser vos erreurs pour progresser.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Maîtriser l'analyse réflexive</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment ne pas tomber dans la simple description ?</h3>
+            <p className="text-secondary">En utilisant des verbes d'analyse : "j'ai déduit", "j'ai anticipé", "j'ai coordonné", "j'ai évalué". Chaque action doit être justifiée par une raison technique ou stratégique.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Faut-il parler de ses échecs ?</h3>
+            <p className="text-secondary">Oui, si vous montrez ce que vous en avez appris. Un professionnel capable d'analyser un échec pour ne plus le reproduire démontre une grande maturité professionnelle, très appréciée des jurys.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelle est la longueur idéale d'une analyse de situation ?</h3>
+            <p className="text-secondary">Comptez entre 5 et 10 pages par situation majeure. Cela permet d'aller suffisamment en profondeur dans les détails techniques et analytiques.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les étapes d'une analyse réussie</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>Contexte :</strong> Cadre, enjeux, contraintes</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>Action :</strong> Ce que j'ai fait précisément</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>Outils :</strong> Ce que j'ai utilisé (logiciels, méthodes)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>Ressources :</strong> Avec qui j'ai collaboré</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> <strong>Analyse :</strong> Pourquoi ce choix ? Quel résultat ?</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Devenez l'expert de votre propre pratique</h2>
+          <p className="text-lg mb-8 opacity-90">Apprenez à théoriser votre expérience avec nos consultants méthodologues spécialisés en analyse réflexive.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Apprendre à analyser mon expérience
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
+  "vae-bts-licence-pro": {
+    title: "Réussir sa VAE pour un BTS ou une Licence Professionnelle",
+    category: "Sectoriel",
+    readTime: "20 min",
+    keywords: ["VAE BTS", "VAE Licence Pro", "validation Bac+2", "validation Bac+3", "référentiel Éducation Nationale"],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Les diplômes de niveau 5 et 6 sont les plus demandés en VAE. Ils exigent une bonne maîtrise technique et une capacité opérationnelle immédiate. Découvrez comment aligner votre expérience terrain avec les attendus académiques de l'Éducation Nationale ou de l'Université pour ces diplômes professionnalisants.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">BTS et Licence Pro : La dimension opérationnelle</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Ces diplômes valident votre capacité à être autonome sur un métier. Le jury cherchera à vérifier que vous maîtrisez non seulement les gestes techniques, mais aussi la gestion de projet et la coordination d'équipe de proximité.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Confronter son CV au référentiel BTS/Licence</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Il est impératif de télécharger le référentiel d'activités et de compétences (RAC) sur le site de l'Éducation Nationale ou de l'Université. Chaque compétence doit être illustrée par un exemple concret de votre quotidien.
+        </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : VAE Bac+2 et Bac+3</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel est le taux de réussite pour un BTS en VAE ?</h3>
+            <p className="text-secondary">Il est excellent pour les candidats bien accompagnés (plus de 85%). La difficulté réside souvent dans les modules transverses comme l'économie ou le droit.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je viser une Licence Pro directement sans avoir de BTS ?</h3>
+            <p className="text-secondary">Oui, c'est tout l'intérêt de la VAE. Si votre expérience de 3-5 ans démontre des compétences de niveau Bac+3, vous pouvez viser la Licence directement.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quelles sont les épreuves pour un BTS ?</h3>
+            <p className="text-secondary">En VAE, il n'y a pas d'épreuves écrites classiques. Votre seule "épreuve" est votre Livret 2 et votre entretien devant le jury.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Tableau : Les attendus selon le niveau</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Niveau</th>
+                <th className="border border-primary/20 p-3 text-left">Compétence clé évaluée</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Bac +2 (BTS)</td>
+                <td className="border border-primary/20 p-3">Maîtrise technique et autonomie opérationnelle</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Bac +3 (Licence Pro)</td>
+                <td className="border border-primary/20 p-3">Spécialisation métier et coordination de projet</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Passez au niveau supérieur</h2>
+          <p className="text-lg mb-8 opacity-90">Validez vos années d'expérience terrain par un diplôme reconnu de l'Éducation Nationale ou de l'Université.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Étudier mes chances de réussite
+            </button>
+          </Link>
+        </div>
+      </div>
+    ),
+  },
   "comment-rediger-livret-2-vae": {
     title: "Comment rédiger son Livret 2 VAE : Guide de rédaction et méthodologie",
     category: "Méthodologie",
@@ -79,6 +1110,50 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Pour en savoir plus sur nos services de rédaction et d'accompagnement, visitez notre <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Questions fréquentes sur la rédaction du Livret 2</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien de pages doit faire un Livret 2 ?</h3>
+            <p className="text-secondary">Il n'y a pas de règle stricte, mais un dossier solide fait généralement entre 50 et 100 pages. L'important est la qualité de l'analyse et la couverture complète du référentiel de compétences.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je me faire aider pour la rédaction ?</h3>
+            <p className="text-secondary">Oui, l'accompagnement est même fortement recommandé. Un expert vous aide à structurer vos idées, à utiliser le bon vocabulaire et à éviter le hors-sujet.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel est le taux de réussite avec un accompagnement ?</h3>
+            <p className="text-secondary">Le taux de validation totale passe de 50% en candidat libre à plus de 90% avec un accompagnement professionnel structuré.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list pour une rédaction réussie</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Analyse du référentiel terminée</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Situations significatives choisies</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Utilisation du "Je" systématique</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Vocabulaire technique maîtrisé</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Preuves annexées et numérotées</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Relecture orthographique faite</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : De l'expérience terrain au diplôme</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "J'avais 15 ans d'expérience en logistique mais aucun diplôme. La rédaction du Livret 2 me faisait peur, j'avais l'impression de ne pas savoir écrire 'académique'. L'accompagnement m'a permis de mettre des mots sur mes compétences quotidiennes. Résultat : Validation totale de mon BTS GTLA du premier coup !"
+          <footer className="mt-2 font-bold text-foreground">— Marc D., Responsable d'exploitation</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Prêt à transformer votre carrière ?</h2>
+          <p className="text-lg mb-8 opacity-90">Confiez la rédaction de votre Livret 2 à nos experts et maximisez vos chances de réussite.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander un devis personnalisé
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -149,6 +1224,72 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Découvrez l'ensemble de nos services d'accompagnement sur notre <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Gérer le calendrier de sa VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je faire une VAE en 6 mois ?</h3>
+            <p className="text-secondary">C'est théoriquement possible si vous avez déjà un dossier de recevabilité et que vous vous consacrez à temps plein à la rédaction, mais les délais administratifs des certificateurs imposent souvent un cycle de 8 à 10 mois.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quand ont lieu les sessions de jury ?</h3>
+            <p className="text-secondary">Les sessions varient selon les ministères et les régions. En général, il y a deux sessions majeures par an (Printemps et Automne). Il est crucial de viser une date de dépôt spécifique.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Que se passe-t-il si je dépasse les délais ?</h3>
+            <p className="text-secondary">Votre recevabilité est généralement valable 1 à 3 ans. Si vous ne déposez pas votre Livret 2 à temps, vous devrez simplement attendre la session suivante, sans perdre le bénéfice de votre éligibilité.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Tableau comparatif : Candidat Libre vs Accompagné</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Critères</th>
+                <th className="border border-primary/20 p-3 text-left">Candidat Libre</th>
+                <th className="border border-primary/20 p-3 text-left">Avec Accompagnement</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Durée moyenne</td>
+                <td className="border border-primary/20 p-3">12 - 18 mois</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">8 - 10 mois</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Risque d'abandon</td>
+                <td className="border border-primary/20 p-3">Élevé (60%)</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">Faible (moins de 10%)</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Taux de validation</td>
+                <td className="border border-primary/20 p-3">Moyen</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">Optimisé (92% de réussite)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Exemple de planning type</h2>
+        <p className="text-secondary mb-6">
+          Voici comment s'organise un parcours classique de 9 mois :
+          - <strong>Mois 1 :</strong> Étude de faisabilité et dépôt du Livret 1.
+          - <strong>Mois 2-3 :</strong> Analyse des activités et début de rédaction des situations.
+          - <strong>Mois 4-6 :</strong> Finalisation du Livret 2 et mise en forme des preuves.
+          - <strong>Mois 7 :</strong> Dépôt officiel du dossier.
+          - <strong>Mois 8-9 :</strong> Préparation intensive à l'oral et passage devant le jury.
+        </p>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Ne perdez plus de temps !</h2>
+          <p className="text-lg mb-8 opacity-90">Nos experts optimisent votre planning pour une obtention rapide de votre diplôme.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Démarrer ma démarche maintenant
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -212,6 +1353,68 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Explorez nos solutions d'accompagnement global sur la <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Bien choisir son diplôme VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je viser un diplôme supérieur à mon niveau actuel ?</h3>
+            <p className="text-secondary">Absolument. C'est tout l'intérêt de la VAE. Vous pouvez viser un Master avec un niveau Bac si vos responsabilités professionnelles correspondent aux attentes du référentiel Bac+5.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Qu'est-ce que le référentiel RNCP ?</h3>
+            <p className="text-secondary">Le Répertoire National des Certifications Professionnelles liste toutes les compétences obligatoires pour obtenir un diplôme. C'est votre "bible" pendant toute la durée de la rédaction.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on changer de diplôme en cours de route ?</h3>
+            <p className="text-secondary">Oui, tant que vous n'avez pas déposé votre Livret 2. Cependant, cela nécessite souvent de recommencer la procédure de recevabilité (Livret 1) pour le nouveau diplôme.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Tableau : Diplômes d'État vs Titres Professionnels</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Caractéristique</th>
+                <th className="border border-primary/20 p-3 text-left">Diplôme d'État (BTS, Master...)</th>
+                <th className="border border-primary/20 p-3 text-left">Titre Professionnel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Délivré par</td>
+                <td className="border border-primary/20 p-3">Éducation Nationale / Université</td>
+                <td className="border border-primary/20 p-3">Ministère du Travail</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Orientation</td>
+                <td className="border border-primary/20 p-3">Académique et théorique</td>
+                <td className="border border-primary/20 p-3">Pratique et opérationnelle</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Reconnaissance</td>
+                <td className="border border-primary/20 p-3">Internationale (LMD)</td>
+                <td className="border border-primary/20 p-3">Nationale (RNCP)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Un choix stratégique payant</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "J'hésitais entre un BTS et une Licence Pro. Mon accompagnateur a analysé mes 10 ans de gestion d'équipe et m'a poussé vers un Master Management. J'avais peur de viser trop haut, mais le jury a validé 100% de mes acquis. Ce diplôme a doublé mes opportunités d'embauche."
+          <footer className="mt-2 font-bold text-foreground">— Sophie L., Directrice de magasin</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Besoin d'un conseil expert ?</h2>
+          <p className="text-lg mb-8 opacity-90">Ne choisissez pas votre diplôme au hasard. Nos consultants vous orientent vers la certification la plus valorisante pour votre profil.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Prendre rendez-vous pour un audit gratuit
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -280,6 +1483,48 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Retrouvez tous nos conseils pour réussir votre diplôme sur la <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Préparer son oral VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment s'habiller pour le jury ?</h3>
+            <p className="text-secondary">Adoptez une tenue professionnelle correspondant aux codes de votre métier. L'idée est de montrer que vous faites déjà partie du corps professionnel visé par le diplôme.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on utiliser un support visuel (PowerPoint) ?</h3>
+            <p className="text-secondary">Cela dépend du certificateur. C'est souvent autorisé pour l'introduction de 10-15 minutes, mais cela ne doit pas devenir une lecture de diapositives. Privilégiez l'échange direct.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Que faire si je ne sais pas répondre à une question ?</h3>
+            <p className="text-secondary">Restez honnête. Expliquez que dans votre pratique actuelle vous n'avez pas rencontré cette situation précise, mais décrivez comment vous iriez chercher l'information ou la ressource nécessaire.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list de préparation J-7</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Présentation orale de 10 min chronométrée et apprise</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Relecture intégrale du Livret 2 pour mémoire</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Liste des 10 questions "pièges" potentielles préparée</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Veille réglementaire et actualité du secteur à jour</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Convocation et pièce d'identité prêtes</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Conseil d'expert : La posture est déterminante</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          N'oubliez jamais que le jury n'est pas là pour vous piéger, mais pour valider que vous êtes un professionnel. Parlez de vos échecs avec recul (ce que vous en avez appris) autant que de vos succès. C'est cette <strong>capacité réflexive</strong> qui distingue un exécutant d'un expert diplômé.
+        </p>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Peur de l'oral ?</h2>
+          <p className="text-lg mb-8 opacity-90">Nos simulations en conditions réelles vous garantissent une sérénité totale le jour de votre soutenance.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Réserver un jury blanc avec un expert
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -346,6 +1591,50 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Découvrez notre expertise complète sur la <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Réussir son dossier de recevabilité</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Que se passe-t-il si mon Livret 1 est refusé ?</h3>
+            <p className="text-secondary">Un refus est rare si le dossier est complet. Généralement, l'organisme demande des pièces complémentaires ou juge que l'expérience n'est pas assez en lien avec le diplôme. Vous pouvez alors viser un autre diplôme ou compléter votre expérience.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien de temps est valable la recevabilité ?</h3>
+            <p className="text-secondary">Une fois l'avis favorable reçu, il est généralement valable 1 à 3 ans selon le certificateur. Cela vous laisse le temps de rédiger sereinement votre Livret 2.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je déposer plusieurs Livret 1 la même année ?</h3>
+            <p className="text-secondary">Oui, vous pouvez déposer jusqu'à trois dossiers de recevabilité pour des diplômes différents la même année civile, mais un seul par diplôme spécifique.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list des documents pour le Livret 1</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Formulaire Cerfa 12818*02 complété</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> CV détaillé et actualisé</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Pièce d'identité en cours de validité</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Certificats de travail originaux</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Dernier diplôme obtenu</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Attestations de formation courte</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Un dossier carré dès le départ</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "J'ai tenté de remplir le Cerfa seule, mais j'étais perdue dans les intitulés RNCP. L'aide du cabinet a été décisive : ils ont su traduire mes 12 ans de secrétariat en compétences 'Gestion de la PME'. Ma recevabilité est arrivée en 3 semaines seulement !"
+          <footer className="mt-2 font-bold text-foreground">— Isabelle M., Office Manager</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Besoin d'une assistance administrative ?</h2>
+          <p className="text-lg mb-8 opacity-90">Ne laissez pas la bureaucratie freiner votre projet. Nous gérons pour vous toute la constitution du Livret 1.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Confier mon dossier à un expert
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -415,6 +1704,49 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Découvrez comment nous valorisons votre parcours sur notre <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Analyser son expérience VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Les périodes de chômage comptent-elles ?</h3>
+            <p className="text-secondary">Non, seules les périodes d'activité réelle (salariée, non salariée, bénévole) sont comptabilisées pour atteindre les 1607 heures requises.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Faut-il avoir exercé toutes les compétences du diplôme ?</h3>
+            <p className="text-secondary">Le jury attend une couverture quasi totale. Si une compétence mineure manque, vous pouvez expliquer comment vos autres expériences vous permettent de la comprendre théoriquement ou envisager une validation partielle.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Comment prouver une expérience bénévole ?</h3>
+            <p className="text-secondary">Il faut fournir une attestation signée par le président de l'association décrivant précisément vos missions, vos responsabilités et le volume horaire effectué.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Suis-je prêt pour la VAE ?</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> J'ai au moins 1607 heures d'expérience en lien avec le diplôme</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je maîtrise le vocabulaire technique de mon métier</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je peux mobiliser 100 à 150h pour la rédaction</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> J'ai accès à des preuves concrètes de mon travail</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je suis capable de prendre du recul sur ma pratique</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : L'importance d'un bon diagnostic</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "Je pensais avoir assez d'expérience pour un Master. Après l'audit, mon consultant m'a montré que mes missions étaient trop opérationnelles pour ce niveau. J'ai visé une Licence Pro à la place, et j'ai eu ma validation totale haut la main. Mieux vaut un succès en Licence qu'un échec en Master."
+          <footer className="mt-2 font-bold text-foreground">— Thomas R., Chef d'équipe BTP</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Un doute sur votre éligibilité ?</h2>
+          <p className="text-lg mb-8 opacity-90">Ne perdez pas de temps dans une voie sans issue. Nos experts réalisent un diagnostic gratuit de votre CV.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander mon diagnostic gratuit
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -479,6 +1811,49 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Plus d'informations sur nos services dédiés sur la <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : VAE et demandeurs d'emploi</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je commencer une VAE sans l'accord de mon conseiller ?</h3>
+            <p className="text-secondary">Il est fortement conseillé d'en parler à votre conseiller France Travail dès le début. Pour obtenir un financement (Pass VAE), son aval est indispensable après étude de votre projet de retour à l'emploi.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Le Pass VAE est-il cumulable avec le CPF ?</h3>
+            <p className="text-secondary">Oui. Si le Pass VAE ne couvre pas l'intégralité des frais, vous pouvez mobiliser vos droits CPF en complément. France Travail peut aussi abonder votre compte CPF dans certains cas.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Combien de temps ai-je pour terminer ma VAE au chômage ?</h3>
+            <p className="text-secondary">Il n'y a pas de limite imposée par France Travail, mais il est dans votre intérêt de la terminer avant la fin de vos droits pour valoriser votre nouveau diplôme rapidement auprès des recruteurs.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Les étapes du financement France Travail</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Rendez-vous avec le conseiller pour valider le projet</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Demande de devis dématérialisé (via KAIROS) au cabinet</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Validation du devis par France Travail</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Signature de la convention d'accompagnement</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Déclenchement de la prestation</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Un retour à l'emploi réussi</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "Après un licenciement économique, je n'arrivais pas à retrouver un poste de cadre sans le diplôme correspondant. Mon conseiller m'a orienté vers la VAE. Financée à 100% par le Pass VAE, ma démarche m'a permis d'obtenir un Master 2. Trois mois après, je signais un nouveau CDI."
+          <footer className="mt-2 font-bold text-foreground">— Rachid B., Directeur Logistique</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Demandeurs d'emploi : profitez de vos droits !</h2>
+          <p className="text-lg mb-8 opacity-90">Nous vous accompagnons dans toutes les démarches administratives auprès de France Travail pour un reste à charge zéro.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Obtenir mon devis KAIROS
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -537,6 +1912,73 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Découvrez nos histoires de réussite sur la <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Obtenir un Master ou Bac+5 par VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Est-ce vraiment possible sans aucun diplôme ?</h3>
+            <p className="text-secondary">Oui, la loi de 2002 ne pose aucune condition de diplôme préalable. Seule votre expérience compte. Si vous gérez des projets complexes, des budgets et des équipes, vous pouvez viser un Master.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Le diplôme obtenu par VAE a-t-il la même valeur ?</h3>
+            <p className="text-secondary">Strictement la même. Le diplôme délivré par VAE est identique à celui obtenu par la formation initiale. Il n'y a aucune mention "obtenu par VAE" sur le parchemin final.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel est le risque d'échec pour un autodidacte ?</h3>
+            <p className="text-secondary">Le risque principal est le manque de hauteur de vue théorique. C'est pourquoi un accompagnement est crucial pour transformer votre "savoir-faire" en "compétences académiques".</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Comparatif : Master VAE vs Master Classique</h2>
+        <div className="overflow-x-auto mb-10">
+          <table className="w-full border-collapse">
+            <thead>
+              <tr className="bg-primary/10">
+                <th className="border border-primary/20 p-3 text-left">Critère</th>
+                <th className="border border-primary/20 p-3 text-left">Master par VAE</th>
+                <th className="border border-primary/20 p-3 text-left">Master Classique (Études)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Durée</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">9 à 12 mois</td>
+                <td className="border border-primary/20 p-3">2 ans (M1 + M2)</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Méthode</td>
+                <td className="border border-primary/20 p-3">Analyse de l'expérience</td>
+                <td className="border border-primary/20 p-3">Cours et examens</td>
+              </tr>
+              <tr>
+                <td className="border border-primary/20 p-3 font-semibold">Coût moyen</td>
+                <td className="border border-primary/20 p-3 text-primary font-bold">2500€ - 4000€ (Financé)</td>
+                <td className="border border-primary/20 p-3">10 000€ - 20 000€ (Écoles privées)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Suis-je au niveau Master ?</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je pilote des projets stratégiques</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je gère des budgets et des ressources financières</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> J'encadre des équipes ou des prestataires</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je prends des décisions avec un impact à long terme</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Je pratique une veille constante dans mon secteur</li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Brisez le plafond de verre !</h2>
+          <p className="text-lg mb-8 opacity-90">Ne laissez plus l'absence de diplôme freiner votre ambition. Nos experts vous aident à obtenir le Master que vous méritez.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Étudier ma faisabilité Master
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -605,6 +2047,49 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Retrouvez nos tarifs transparents sur la <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Budget et Financement VAE</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel est le reste à charge moyen pour un candidat ?</h3>
+            <p className="text-secondary">Grâce à la mobilisation du CPF et des OPCO, plus de 80% de nos clients bénéficient d'un financement intégral, soit un reste à charge de 0€.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Peut-on payer en plusieurs fois ?</h3>
+            <p className="text-secondary">Oui, si vous choisissez l'auto-financement (sans passer par le CPF), nous proposons des facilités de paiement jusqu'à 4 fois sans frais.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Le financement CPF est-il immédiat ?</h3>
+            <p className="text-secondary">Une fois votre demande validée sur la plateforme MonCompteFormation, il y a un délai de réflexion obligatoire de 11 jours ouvrés avant de pouvoir débuter l'accompagnement.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Optimiser son budget VAE</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 mb-8">
+          <ul className="space-y-3">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Vérifier mon solde CPF sur le site officiel</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Demander une attestation de droits à mon OPCO (pour les salariés)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Comparer les forfaits d'accompagnement (Heures vs Livrables)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Anticiper les frais annexes (inscription certificateur, jury)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Se renseigner sur les aides régionales spécifiques</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Un investissement rentable</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "J'avais peur du coût de l'accompagnement pour mon Master. Le cabinet m'a aidé à monter mon dossier CPF et à obtenir un abondement de mon entreprise. Finalement, je n'ai rien déboursé personnellement. Avec mon nouveau diplôme, j'ai obtenu une augmentation de 15%."
+          <footer className="mt-2 font-bold text-foreground">— Julien V., Responsable Achats</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Combien coûte votre VAE ?</h2>
+          <p className="text-lg mb-8 opacity-90">Obtenez une réponse claire et personnalisée sous 24h, incluant toutes les possibilités de financement.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Simuler mon financement gratuitement
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
@@ -690,6 +2175,54 @@ export const articleDataNew: Record<string, {
         <p className="mt-8 text-base text-secondary italic">
           Découvrez comment nous aidons les professionnels à franchir un cap sur notre <Link href="/"><span className="text-primary hover:underline cursor-pointer">page d'accueil</span></Link>.
         </p>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : VAE vs Formation Continue</h2>
+        <div className="space-y-6 mb-12">
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">La VAE est-elle plus difficile qu'une formation ?</h3>
+            <p className="text-secondary">Elle n'est pas plus "difficile", mais elle demande des compétences différentes. Là où la formation demande d'apprendre, la VAE demande d'analyser. C'est un effort intellectuel de prise de recul qui peut être intense.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Puis-je rater ma VAE et devoir faire une formation ?</h3>
+            <p className="text-secondary">En cas de validation partielle, le jury vous préconise souvent des modules de formation spécifiques pour valider les compétences manquantes. Vous ne repartez jamais de zéro.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-bold text-foreground mb-2">Quel est le plus valorisé par les recruteurs ?</h3>
+            <p className="text-secondary">Les recruteurs apprécient de plus en plus la VAE car elle prouve non seulement que vous avez le niveau théorique, mais surtout que vous savez l'appliquer concrètement en entreprise.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Choisir sa voie</h2>
+        <div className="bg-secondary/5 border border-secondary/20 rounded-lg p-6 mb-8">
+          <p className="font-bold mb-4">Choisissez la VAE si :</p>
+          <ul className="space-y-2 mb-6">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Vous avez plus de 3 ans d'expérience sur le métier visé</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Vous ne pouvez pas vous libérer à temps plein pour des cours</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-primary" /> Vous avez besoin du diplôme rapidement (moins d'un an)</li>
+          </ul>
+          <p className="font-bold mb-4">Choisissez la formation si :</p>
+          <ul className="space-y-2">
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-secondary" /> Vous changez radicalement de secteur (reconversion)</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-secondary" /> Vous avez besoin d'acquérir de nouvelles bases techniques</li>
+            <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-secondary" /> Vous disposez d'un financement long et d'une disponibilité totale</li>
+          </ul>
+        </div>
+
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Le choix de la pragmatique</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "À 45 ans, je ne me voyais pas retourner à l'école pendant 2 ans pour obtenir mon Master RH. La VAE a été une révélation. J'ai pu continuer à travailler tout en préparant mon dossier le soir et le week-end. En 10 mois, c'était bouclé. C'est la voie royale pour les actifs."
+          <footer className="mt-2 font-bold text-foreground">— Nathalie P., DRH</footer>
+        </blockquote>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-secondary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Toujours un doute ?</h2>
+          <p className="text-lg mb-8 opacity-90">Nos conseillers comparent pour vous les deux parcours selon votre profil et vos contraintes personnelles.</p>
+          <Link href="/contact">
+            <button className="bg-white text-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Demander un comparatif personnalisé
+            </button>
+          </Link>
+        </div>
       </div>
     ),
   },
