@@ -106,12 +106,18 @@ export default function Home() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="relative mx-auto w-full max-w-[540px] lg:max-w-none"
             >
-              <div className="rounded-xl overflow-hidden relative shadow-lg bg-foreground/5">
-                <img 
-                  src="/desk-hero.png" 
-                  alt="Bureau d'expert académique" 
-                  className="object-cover w-full h-full"
-                />
+              <div className="relative">
+                <div className="rounded-2xl overflow-hidden shadow-2xl bg-foreground/5 border-4 border-white ring-1 ring-border/20 max-h-[420px] md:max-h-[480px]">
+                  <img 
+                    src="/expert-photo.jpg" 
+                    alt="Expert rédacteur VAE — Cabinet RédactionVAE" 
+                    className="object-cover w-full h-full object-top"
+                  />
+                </div>
+                {/* Decorative badge */}
+                <div className="absolute -bottom-3 -right-3 bg-primary text-white rounded-xl px-4 py-2 shadow-lg font-bold text-sm">
+                  500+ dossiers validés
+                </div>
               </div>
               {/* Floating badge */}
               <div className="absolute -bottom-4 left-4 md:left-8 bg-white rounded-lg p-3 shadow-lg border border-border/30 flex items-center gap-3">
