@@ -66,3 +66,9 @@ id = "JpMhEalVqTgcRQN61unq8"
 uri = "file://artifacts/redaction-vae/public/testimonial-claire.png"
 type = "image"
 title = "testimonial claire"
+
+[[generated]]
+id = "sEXhCPK3qObeA68jtwpYL"
+uri = "file://artifacts/redaction-vae/public/expert-portrait.png"
+type = "image"
+title = "expert portrait owner"

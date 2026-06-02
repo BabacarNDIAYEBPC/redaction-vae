@@ -209,27 +209,27 @@ export default function Home() {
             <div className="grid md:grid-cols-5 gap-10 items-center">
               <div className="md:col-span-2 flex justify-center">
                 <div className="relative">
-                  <div className="w-56 h-56 rounded-3xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-border/30">
+                  <div className="w-56 h-72 rounded-3xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-border/30">
                     <img 
-                      src="/success-diploma.png" 
-                      alt="Professionnel obtenant son diplôme VAE" 
+                      src="/expert-portrait.png" 
+                      alt="Expert fondateur de RédactionVAE — accompagnement VAE professionnel" 
                       className="w-full h-full object-cover"
                     />
                   </div>
                   <div className="absolute -bottom-3 -right-3 bg-primary text-white rounded-xl px-4 py-2 shadow-lg font-bold text-sm">
-                    Diplôme obtenu
+                    6 ans d'expertise
                   </div>
                 </div>
               </div>
               <div className="md:col-span-3 text-center md:text-left">
                 <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-5">
-                  Pourquoi <span className="text-primary">98%</span> de nos clients valident leur diplôme ?
+                  Votre expert derrière <span className="text-primary">RédactionVAE</span>
                 </h2>
                 <p className="text-lg text-secondary leading-relaxed mb-8">
-                  Parce qu'un Livret 2 réussi, ce n'est pas un catalogue de tâches. C'est une 
-                  <strong> théorisation de votre expertise</strong> dans un langage que le jury comprend. 
-                  Nous traduisons votre expérience brute en compétences certifiables — 
-                  avec la rigueur académique exigée par le référentiel RNCP.
+                  Depuis 6 ans, j'accompagne des professionnels de tous horizons à obtenir leur diplôme par la VAE. 
+                  Mon approche ? <strong>Transformer votre expérience brute en compétences certifiables</strong> — 
+                  avec le vocabulaire, la structure et la rigueur que le jury attend. 
+                  Chaque Livret 2 est une traduction stratégique de votre expertise, pas un catalogue de tâches.
                 </p>
                 <div className="flex flex-wrap justify-center md:justify-start gap-4">
                   {[
