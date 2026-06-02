@@ -51,7 +51,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
       }
     } catch (err) {
       setStatus("error");
-      setErrorMessage("Impossible d'envoyer la demande. Veuillez r\u00e9essayer.");
+      setErrorMessage("Impossible d'envoyer la demande. Veuillez réessayer.");
     }
   };
 
@@ -70,9 +70,9 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
             <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-4">
               <CheckCircle className="w-8 h-8 text-green-600" />
             </div>
-            <h3 className="text-xl font-bold text-green-800 mb-2">Demande envoy\u00e9e !</h3>
+            <h3 className="text-xl font-bold text-green-800 mb-2">Demande envoyée !</h3>
             <p className="text-green-700 leading-relaxed">
-              Votre demande a bien \u00e9t\u00e9 transmise. Notre \u00e9quipe vous recontactera sous 24h pour votre diagnostic gratuit.
+              Votre demande a bien été transmise. Notre équipe vous recontactera sous 24h pour votre diagnostic gratuit.
             </p>
           </motion.div>
         ) : (
@@ -121,7 +121,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div className="space-y-2">
                 <Label htmlFor="phone" className="text-sm font-semibold">
-                  T\u00e9l\u00e9phone
+                  Téléphone
                 </Label>
                 <Input
                   id="phone"
@@ -135,7 +135,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
               </div>
               <div className="space-y-2">
                 <Label htmlFor="diplomaTarget" className="text-sm font-semibold">
-                  Dipl\u00f4me vis\u00e9
+                  Diplôme visé
                 </Label>
                 <Input
                   id="diplomaTarget"
@@ -159,7 +159,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
                 required
                 value={formData.message}
                 onChange={handleChange}
-                placeholder="D\u00e9crivez bri\u00e8vement votre parcours, le dipl\u00f4me vis\u00e9 et vos questions..."
+                placeholder="Décrivez brièvement votre parcours, le diplôme visé et vos questions..."
                 rows={5}
                 className="rounded-xl bg-white border-border focus:border-primary focus:ring-2 focus:ring-primary/20 resize-none"
               />
@@ -199,8 +199,8 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
             </Button>
 
             <p className="text-xs text-muted-foreground text-center">
-              En soumettant ce formulaire, vous acceptez notre politique de confidentialit\u00e9.
-              R\u00e9ponse sous 24h ouvr\u00e9es.
+              En soumettant ce formulaire, vous acceptez notre politique de confidentialité.
+              Réponse sous 24h ouvrées.
             </p>
           </motion.form>
         )}
