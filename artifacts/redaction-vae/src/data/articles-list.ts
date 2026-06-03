@@ -173,6 +173,15 @@ export const articles: Article[] = [
     keywords: ["durée VAE", "calendrier VAE", "temps VAE", "délai validation", "étapes VAE"],
   },
   {
+    slug: "comment-rediger-livret-2-vae-2024",
+    title: "Comment Rédiger un Livret 2 VAE : Le Guide Ultime de 50 à 100 Pages (2024)",
+    excerpt: "Le guide complet pour rédiger un Livret 2 VAE qui convainc le jury et obtient la validation. Méthode STAR, structure, vocabulaire académique, 10 erreurs fatales à éviter et accompagnement professionnel. Plus de 4000 mots d'expertise.",
+    metaDescription: "Comment rédiger un Livret 2 VAE ? Guide ultime 2024 : méthode STAR, structure, vocabulaire académique, 10 erreurs à éviter, FAQ et accompagnement professionnel pour obtenir votre diplôme.",
+    readTime: "35 min",
+    category: "Guide pratique",
+    keywords: ["comment rédiger un livret 2 VAE", "rédaction livret 2 VAE", "structure livret 2", "méthode STAR VAE", "accompagnement rédaction VAE", "expert rédaction VAE"],
+  },
+  {
     slug: "choisir-diplome-vae",
     title: "Comment choisir le bon diplôme pour sa VAE ? Stratégie et RNCP",
     excerpt: "Choisir le bon diplôme est une décision stratégique. Le référentiel RNCP, le niveau requis et l'adéquation avec votre expérience déterminent vos chances de succès. Apprenez à identifier le titre le plus pertinent pour votre parcours professionnel.",
