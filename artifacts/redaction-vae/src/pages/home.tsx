@@ -133,8 +133,8 @@ export default function Home() {
               <div className="relative">
                 <div className="rounded-3xl overflow-hidden shadow-2xl shadow-primary/10 border-4 border-white ring-1 ring-border/20">
                   <img 
-                    src="/expert-portrait.jpg" 
-                    alt="Fondateur RédactionVAE — expert en rédaction de Livret 2" 
+                    src="/hero-team.png" 
+                    alt="Équipe RédactionVAE — experts en rédaction de Livret 2 VAE" 
                     className="object-cover w-full h-[480px] md:h-[560px] object-top"
                   />
                 </div>

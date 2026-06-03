@@ -72,3 +72,9 @@ id = "sEXhCPK3qObeA68jtwpYL"
 uri = "file://artifacts/redaction-vae/public/expert-portrait.png"
 type = "image"
 title = "expert portrait owner"
+
+[[generated]]
+id = "BFYyGHbHds77pbCzwQs4S"
+uri = "file://artifacts/redaction-vae/public/hero-team.png"
+type = "image"
+title = "hero team diverse professionals"
