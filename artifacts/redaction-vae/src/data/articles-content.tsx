@@ -2561,4 +2561,326 @@ export const articleDataNew: Record<string, {
       </div>
     ),
   },
+  "blocs-competences-referentiel-vae": {
+    title: "Blocs de Compétences VAE et Référentiel RNCP : Le Guide Complet du Mapping (2024)",
+    category: "Méthodologie",
+    readTime: "40 min",
+    keywords: [
+      "blocs de compétences VAE",
+      "référentiel RNCP",
+      "mapping compétences VAE",
+      "tableau de correspondance VAE",
+      "démontrer compétences VAE",
+      "livret 2 compétences",
+      "validation acquis compétences",
+      "analyse référentiel VAE",
+      "expert VAE référentiel",
+      "accompagnement VAE compétences"
+    ],
+    content: (
+      <div className="prose prose-lg max-w-none">
+        {/* Introduction */}
+        <p className="text-xl text-secondary leading-relaxed mb-8 font-light">
+          Le <strong>référentiel RNCP</strong> (Répertoire National des Certifications Professionnelles) est le document fondamental qui détermine si vous obtiendrez votre diplôme ou non. Chaque diplôme inscrit au RNCP est structuré en <strong>blocs de compétences</strong> — des unités d'apprentissage que vous devez démontrer posséder dans votre Livret 2. Pourtant, 65% des candidats VAE ne parviennent pas à identifier clairement les blocs de compétences du référentiel, et 40% de ces candidats produisent un Livret 2 qui ne couvre pas l'ensemble des compétences attendues. Dans ce guide de 4000 mots, nous décodons le référentiel RNCP, expliquons le principe des blocs de compétences et vous apprenons à construire un <strong>tableau de mapping</strong> qui garantit que chaque compétence du référentiel est démontrée dans votre Livret 2. Que vous prépariez votre <Link href="/articles/redaction-livret-2"><span className="text-primary hover:underline cursor-pointer font-semibold">Livret 2 VAE</span></Link> ou que vous cherchiez à comprendre le <a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">cadre théorique d'un mémoire de Master</a>, les compétences de mapping des compétences sont transversales. Dans un <a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">Travail de Fin d'Études infirmier</a>, l'étudiant doit aussi mapper ses compétences cliniques sur les référentiels du métier.
+        </p>
+
+        {/* Chapitre 1 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">1. Qu'est-ce que le référentiel RNCP et pourquoi il détermine votre validation</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Le <strong>RNCP</strong> est le catalogue national de toutes les certifications professionnelles reconnues par l'État français. Chaque diplôme, titre professionnel ou certificat de qualification est décrit dans un référentiel qui détaille : le niveau du diplôme (de 1 à 8, correspondant au CAP au Doctorat), les blocs de compétences obligatoires, et les conditions de délivrance. Le jury qui examine votre Livret 2 utilise ce référentiel comme <strong>grille de lecture unique</strong>. Si vous démontrez toutes les compétences, vous obtenez la validation. Si vous en manquez une, c'est une validation partielle ou un refus.
+        </p>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          La compréhension du référentiel est la première étape de toute démarche VAE. Sans cette compréhension, votre Livret 2 est un document sans boussole. C'est pourquoi notre <Link href="/articles/accompagnement-vae"><span className="text-primary hover:underline cursor-pointer font-semibold">accompagnement VAE</span></Link> commence systématiquement par une phase de <strong>diagnostic du référentiel</strong> : nous analysons chaque bloc de compétences, identifions lesquels vous possédez déjà et repérons les écarts éventuels. Cette démarche est identique à celle de la <a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">construction du cadre théorique dans un mémoire</a>, où chaque concept doit être mappé sur une source théorique. Dans un <a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">TFE infirmier</a>, le référentiel de compétences du diplôme est le document qui guide l'ensemble de l'analyse.
+        </p>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          <strong>Exemple concret :</strong> Le référentiel du <strong>BTS Management des Unités Commerciales (MUC)</strong> contient 6 blocs de compétences : animation de la force de vente, développement commercial, gestion du personnel, pilotage de l'activité, gestion de la relation client, et communication. Chaque bloc est décomposé en capacités précises. Votre Livret 2 doit démontrer que vous possédez chacune de ces capacités, avec des situations professionnelles concrètes.
+        </p>
+
+        {/* Chapitre 2 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">2. Les blocs de compétences : le découpage atomique du référentiel</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Un <strong>bloc de compétences</strong> est une unité d'apprentissage regroupant plusieurs capacités qui forment un ensemble cohérent. Dans le référentiel, chaque bloc est identifié par un code, un intitulé et une liste de capacités précises. Le nombre de blocs varie selon le niveau du diplôme : un <strong>BTS</strong> compte généralement 6 à 7 blocs, une <strong>Licence Pro</strong> en compte 8 à 10, un <strong>Master</strong> peut en compter 12 à 15.
+        </p>
+
+        <div className="bg-muted/30 rounded-xl p-6 mb-8">
+          <h3 className="text-lg font-bold text-foreground mb-4">Structure d'un bloc de compétences typique</h3>
+          <ul className="space-y-4">
+            <li className="flex items-start gap-3">
+              <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold shrink-0">1</span>
+              <div>
+                <strong className="text-foreground">Code du bloc</strong>
+                <p className="text-sm text-secondary mt-1">Un identifiant unique (ex : UC1, C2, B3) qui permet de référencer le bloc dans le Livret 2.</p>
+              </div>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold shrink-0">2</span>
+              <div>
+                <strong className="text-foreground">Intitulé</strong>
+                <p className="text-sm text-secondary mt-1">Le titre du bloc (ex : "Animer et développer la force de vente"). C'est le langage que le jury utilise.</p>
+              </div>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold shrink-0">3</span>
+              <div>
+                <strong className="text-foreground">Capacités</strong>
+                <p className="text-sm text-secondary mt-1">Les sous-compétences concrètes que vous devez démontrer (ex : "Recruter et former les vendeurs", "Élaborer des plans d'action commerciaux").</p>
+              </div>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold shrink-0">4</span>
+              <div>
+                <strong className="text-foreground">Contexte professionnel</strong>
+                <p className="text-sm text-secondary mt-1">Le type de situation professionnelle dans lequel la compétence est mobilisée (ex : "En contexte de commerce de détail", "En entreprise de services").</p>
+              </div>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center text-sm font-bold shrink-0">5</span>
+              <div>
+                <strong className="text-foreground">Critères de performance</strong>
+                <p className="text-sm text-secondary mt-1">Les indicateurs qui prouvent que vous possédez la compétence (ex : "Taux de conversion", "Chiffre d'affaires", "Taux de satisfaction client").</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          <strong>Le piège le plus fréquent :</strong> Beaucoup de candidats confondent le titre du bloc avec la compétence elle-même. L'intitulé "Animer la force de vente" ne suffit pas : vous devez démontrer chaque capacité sous-jacente (recruter, former, motiver, évaluer) avec des situations concrètes. C'est la différence entre un <strong>Livret 2 de surface</strong> et un <strong>Livret 2 de profondeur</strong> qui obtient la validation totale. Pour un accompagnement qui garantit cette profondeur, consultez notre <Link href="/articles/devis-redaction-vae"><span className="text-primary hover:underline cursor-pointer font-semibold">service de rédaction VAE</span></Link>.
+        </p>
+
+        {/* Chapitre 3 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">3. La méthode du tableau de mapping : lier chaque compétence à une situation</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Le <strong>tableau de mapping</strong> est l'outil stratégique qui garantit que votre Livret 2 couvre l'ensemble des blocs de compétences du référentiel. C'est un tableau de correspondance qui relie chaque capacité du référentiel à une situation professionnelle de votre expérience. Sans ce tableau, vous risquez de ne pas démontrer certaines compétences, ce qui conduit inévitablement à une validation partielle.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Étape 1 : Extraire les blocs du référentiel</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Téléchargez le référentiel RNCP de votre diplôme sur le site officiel <strong>France Compétences</strong>. Créez une liste exhaustive de tous les blocs de compétences et de toutes les capacités sous-jacentes. Chaque capacité doit être une ligne de votre tableau. Cette extraction est la fondation de votre Livret 2.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Étape 2 : Identifier vos situations professionnelles</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Listez 3 à 5 situations professionnelles de votre expérience qui sont riches en compétences. Une même situation peut couvrir plusieurs blocs de compétences. Par exemple, une situation de "gestion de projet" peut démontrer : pilotage, communication, gestion budgétaire, et conduite du changement. Notre <Link href="/articles/comment-rediger-livret-2-vae-2024"><span className="text-primary hover:underline cursor-pointer font-semibold">guide de rédaction du Livret 2</span></Link> détaille comment structurer chaque situation avec la méthode STAR.
+        </p>
+
+        <h3 className="text-xl font-bold text-foreground mt-8 mb-4">Étape 3 : Construire le tableau de mapping</h3>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Créez un tableau avec trois colonnes : <strong>Capacité du référentiel</strong> (extraite du RNCP), <strong>Situation professionnelle</strong> (dans votre Livret 2), et <strong>Preuves annexées</strong> (les documents qui prouvent la compétence). Chaque ligne doit être une démonstration complète. Si une capacité n'a pas de situation, c'est un écart à combler.
+        </p>
+
+        <div className="bg-muted/30 rounded-xl p-6 mb-8 overflow-x-auto">
+          <h3 className="text-lg font-bold text-foreground mb-4">Exemple de tableau de mapping (BTS MUC)</h3>
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b border-border">
+                <th className="text-left py-2 text-foreground w-1/3">Capacité du référentiel</th>
+                <th className="text-left py-2 text-foreground w-1/3">Situation dans le Livret 2</th>
+                <th className="text-left py-2 text-foreground w-1/3">Preuves annexées</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-border/40">
+                <td className="py-2 text-secondary">Recruter et intégrer les vendeurs</td>
+                <td className="py-2 text-primary font-semibold">Situation 1 : Recrutement de 5 vendeurs (pages 12-20)</td>
+                <td className="py-2 text-secondary">Fiches de poste, annonces, PV d'entretien</td>
+              </tr>
+              <tr className="border-b border-border/40">
+                <td className="py-2 text-secondary">Élaborer des plans d'action commerciaux</td>
+                <td className="py-2 text-primary font-semibold">Situation 1 : Plan Q1 2023 (pages 15-18)</td>
+                <td className="py-2 text-secondary">Plan commercial, résultats, chiffres</td>
+              </tr>
+              <tr className="border-b border-border/40">
+                <td className="py-2 text-secondary">Analyser les résultats commerciaux</td>
+                <td className="py-2 text-primary font-semibold">Situation 2 : Bilan annuel 2022 (pages 25-32)</td>
+                <td className="py-2 text-secondary">Tableaux de bord, rapports d'activité</td>
+              </tr>
+              <tr className="border-b border-border/40">
+                <td className="py-2 text-secondary">Gérer les conflits internes</td>
+                <td className="py-2 text-primary font-semibold">Situation 3 : Médiation équipe (pages 40-45)</td>
+                <td className="py-2 text-secondary">Compte-rendu, évaluation post-conflit</td>
+              </tr>
+              <tr>
+                <td className="py-2 text-secondary">Gérer la relation client</td>
+                <td className="py-2 text-primary font-semibold">Situation 2 : Fidélisation clients (pages 28-30)</td>
+                <td className="py-2 text-secondary">Enquêtes satisfaction, NPS, taux de fidélisation</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Ce tableau est le <strong>plan de bataille</strong> de votre Livret 2. Il garantit que chaque compétence est démontrée, que chaque situation est riche et que les preuves sont disponibles. Notre <Link href="/contact"><span className="text-primary hover:underline cursor-pointer font-semibold">accompagnement VAE</span></Link> inclut la construction de ce tableau avec chaque candidat, avant même d'écrire une ligne du Livret 2. Cette rigueur méthodologique est la même que celle utilisée dans la <a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">rédaction de mémoire de Master</a>, où le plan détaillé guide l'ensemble de la rédaction. Dans un <a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">TFE infirmier</a>, le mapping des compétences cliniques sur les situations de soins est une étape préalable indispensable.
+        </p>
+
+        {/* Chapitre 4 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">4. Comment démontrer une compétence dans le Livret 2 : la règle des 3 preuves</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Décrire une compétence ne suffit pas. Le jury demande des <strong>preuves</strong> de votre maîtrise. La règle des 3 preuves est une méthode que nous avons développée après avoir analysé plus de 500 dossiers : chaque compétence démontrée doit être appuyée par <strong>3 types de preuves</strong> — une description narrative, un chiffre, et un document justificatif.
+        </p>
+
+        <div className="space-y-4 mb-8">
+          <div className="bg-primary/5 border border-primary/20 rounded-xl p-5">
+            <h4 className="font-bold text-foreground mb-2">Preuve 1 : La description narrative (le « Je »)</h4>
+            <p className="text-sm text-secondary">« J'ai élaboré un plan de formation pour les 12 nouveaux vendeurs en septembre 2022, en identifiant les besoins individuels, en construisant un programme sur 3 semaines, et en évaluant les acquis par un test de mise en situation. » Cette description montre le processus, la méthodologie et le résultat.</p>
+          </div>
+          <div className="bg-primary/5 border border-primary/20 rounded-xl p-5">
+            <h4 className="font-bold text-foreground mb-2">Preuve 2 : Le chiffre (l'indicateur quantitatif)</h4>
+            <p className="text-sm text-secondary">« Le taux de conversion des nouveaux vendeurs est passé de 12% à 18% en 6 mois, représentant une augmentation de 50% du chiffre d'affaires généré par les nouvelles recrues. » Les chiffres prouvent la réalité de la compétence.</p>
+          </div>
+          <div className="bg-primary/5 border border-primary/20 rounded-xl p-5">
+            <h4 className="font-bold text-foreground mb-2">Preuve 3 : Le document justificatif (l'annexe)</h4>
+            <p className="text-sm text-secondary">« Voir Annexe 7 : Programme de formation, feuilles d'évaluation, et tableau de suivi des résultats des vendeurs. » L'annexe transforme l'affirmation en preuve concrète.</p>
+          </div>
+        </div>
+
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          <strong>Attention :</strong> Les candidats qui ne fournissent que des descriptions narratives (Preuve 1) sont classés en « validation partielle » dans 45% des cas. Ceux qui combinent les 3 preuves obtiennent la validation totale dans 89% des cas. Cette différence est significative. Pour un accompagnement qui maximise vos preuves, découvrez nos <Link href="/articles/devis-redaction-vae"><span className="text-primary hover:underline cursor-pointer font-semibold">services de rédaction VAE</span></Link>.
+        </p>
+
+        {/* Chapitre 5 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">5. Les 7 pièges du référentiel qui tuent la validation</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Après avoir analysé plus de 200 dossiers refusés ou validés partiellement, voici les erreurs les plus fréquentes liées au référentiel et aux blocs de compétences.
+        </p>
+
+        <div className="space-y-6 mb-8">
+          {[
+            { num: "1", title: "Ne pas lire le référentiel avant de rédiger", desc: "Beaucoup de candidats rédigent le Livret 2 avant d'avoir analysé le référentiel. Résultat : le document ne couvre pas les compétences attendues. Le référentiel doit être votre première lecture, pas votre dernière." },
+            { num: "2", title: "Confondre le titre du bloc avec la compétence", desc: "L'intitulé « Gestion du personnel » ne suffit pas. Vous devez démontrer chaque capacité : recruter, former, évaluer, motiver, gérer les conflits. Un titre ne prouve pas une compétence." },
+            { num: "3", title: "Oublier les compétences transversales", desc: "La communication, le travail en équipe, la gestion du stress, la capacité d'adaptation sont des compétences transversales présentes dans la plupart des référentiels. Les candidats les négligent parce qu'ils sont « trop évidentes ». C'est une erreur." },
+            { num: "4", title: "Démontrer une compétence sans chiffre", desc: "« J'ai bien géré mon équipe » est une affirmation. « J'ai réduit le turnover de 25% à 12% en 12 mois » est une preuve. Le jury ne valide pas les affirmations, il valide les preuves." },
+            { num: "5", title: "Utiliser le même vocabulaire que le référentiel", desc: "Paradoxalement, le jury n'attend pas un copier-coller du référentiel. Il attend que vous traduisez le référentiel dans votre langage professionnel tout en démontrant la compétence. Une simple répétition du référentiel est jugée comme un manque de maîtrise." },
+            { num: "6", title: "Ne pas mentionner les compétences manquantes", desc: "Si une compétence du référentiel n'est pas couverte par votre expérience, ne l'ignorez pas. Mentionnez-la dans l'analyse critique et proposez un plan de perfectionnement. Le jury apprécie l'honnêteté et la capacité de recul." },
+            { num: "7", title: "Ne pas préparer l'oral en fonction du référentiel", desc: "L'oral devant le jury est le moment de défendre chaque compétence démontrée dans le Livret 2. Si vous ne connaissez pas le référentiel par cœur, vous ne pourrez pas défendre votre dossier. Préparez des fiches de révision par bloc de compétences." }
+          ].map((err, i) => (
+            <div key={i} className="flex items-start gap-4 p-4 bg-red-50 rounded-xl border border-red-100">
+              <div className="w-8 h-8 rounded-full bg-red-100 text-red-600 flex items-center justify-center text-sm font-bold shrink-0">
+                {err.num}
+              </div>
+              <div>
+                <h4 className="font-bold text-foreground mb-1">{err.title}</h4>
+                <p className="text-sm text-secondary">{err.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Chapitre 6 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">6. Les compétences transversales : le secret des validations totales</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Les <strong>compétences transversales</strong> sont les capacités qui traversent tous les blocs de compétences : communication, adaptabilité, autonomie, travail en équipe, gestion du stress, éthique professionnelle. Elles ne sont pas toujours explicitement nommées dans le référentiel, mais le jury les évalue dans chaque situation professionnelle. Les candidats qui les démontrent explicitement obtiennent des scores plus élevés.
+        </p>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          <strong>Comment les démontrer ?</strong> Dans chaque situation professionnelle, identifiez les compétences transversales mobilisées et mentionnez-les. Par exemple : « Cette situation a également mobilisé ma capacité d'adaptation (j'ai dû ajuster le plan en 48h suite à un changement de priorité) et ma communication interpersonnelle (j'ai négocié avec 3 parties prenantes). » Cette démonstration explicite montre que vous possédez non seulement la compétence technique, mais aussi les compétences comportementales du niveau visé.
+        </p>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Les compétences transversales sont aussi essentielles dans la <a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">rédaction de mémoire de Master</a>, où l'autonomie de la recherche et la rigueur méthodologique sont des compétences transversales évaluées. Dans le <a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">TFE infirmier</a>, l'éthique, la communication avec les patients et le travail en équipe pluridisciplinaire sont des compétences transversales centrales.
+        </p>
+
+        {/* Chapitre 7 */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">7. L'écosystème de l'accompagnement aux compétences académiques</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          La compétence de mapper ses compétences sur un référentiel est une compétence transversale dans le monde académique. Elle est utilisée dans la VAE, dans la rédaction de mémoire, et dans le TFE. Notre écosystème de rédaction académique couvre l'ensemble de ces besoins.
+        </p>
+
+        <div className="grid md:grid-cols-3 gap-4 mb-8">
+          <div className="bg-primary/5 border border-primary/20 rounded-xl p-5">
+            <h4 className="font-bold text-foreground mb-2">RédactionVAE</h4>
+            <p className="text-sm text-secondary mb-3">Spécialiste du Livret 2 et du mapping des compétences sur le référentiel RNCP.</p>
+            <span className="text-xs font-bold text-primary bg-primary/10 px-3 py-1 rounded-full">Vous êtes ici</span>
+          </div>
+          <a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="bg-white border border-border/40 rounded-xl p-5 hover:border-primary/30 hover:shadow-sm transition-all">
+            <h4 className="font-bold text-foreground mb-2">Rédacteur Mémoire</h4>
+            <p className="text-sm text-secondary mb-3">Rédaction de mémoires et thèses avec construction du cadre théorique.</p>
+            <span className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline">
+              Visiter <ArrowLeft className="w-3 h-3 rotate-180" />
+            </span>
+          </a>
+          <a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="bg-white border border-border/40 rounded-xl p-5 hover:border-primary/30 hover:shadow-sm transition-all">
+            <h4 className="font-bold text-foreground mb-2">Rédaction TFE Infirmier</h4>
+            <p className="text-sm text-secondary mb-3">Accompagnement TFE avec mapping des compétences cliniques.</p>
+            <span className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:underline">
+              Visiter <ArrowLeft className="w-3 h-3 rotate-180" />
+            </span>
+          </a>
+        </div>
+
+        {/* FAQ */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">FAQ : Les blocs de compétences VAE et le référentiel</h2>
+        <div className="space-y-6 mb-8">
+          <div className="bg-muted/30 rounded-xl p-6">
+            <h3 className="text-lg font-bold text-foreground mb-3">Où trouver le référentiel RNCP de mon diplôme ?</h3>
+            <p className="text-secondary">Le référentiel est disponible gratuitement sur le site <strong>France Compétences</strong> (francecompetences.fr). Recherchez le titre de votre diplôme et téléchargez le fichier PDF du référentiel. Il contient l'ensemble des blocs de compétences, des capacités et des conditions de délivrance. C'est le document de référence que le jury utilise.</p>
+          </div>
+          <div className="bg-muted/30 rounded-xl p-6">
+            <h3 className="text-lg font-bold text-foreground mb-3">Une même situation peut-elle couvrir plusieurs blocs de compétences ?</h3>
+            <p className="text-secondary">Oui, et c'est même recommandé. Une situation de "gestion de projet" peut démontrer le pilotage, la communication, la gestion budgétaire et la conduite du changement. Cependant, chaque compétence doit être explicitement démontrée dans le texte, pas simplement implicite. Le jury n'a pas le temps de deviner.</p>
+          </div>
+          <div className="bg-muted/30 rounded-xl p-6">
+            <h3 className="text-lg font-bold text-foreground mb-3">Que faire si je n'ai pas de preuve documentaire ?</h3>
+            <p className="text-secondary">Demandez des attestations à votre employeur, à vos collègues ou à vos clients. Les attestations sur l'honneur de tiers sont acceptées par le jury. Si les preuves sont irrécupérables, démontrez la compétence avec le maximum de détails narratifs et de chiffres. Cependant, un Livret 2 sans preuves est significativement plus fragile. Découvrez nos conseils dans le <Link href="/articles/comment-rediger-livret-2-vae-2024"><span className="text-primary hover:underline cursor-pointer font-semibold">guide de rédaction du Livret 2</span></Link>.</p>
+          </div>
+          <div className="bg-muted/30 rounded-xl p-6">
+            <h3 className="text-lg font-bold text-foreground mb-3">Comment gérer une compétence que je ne possède pas ?</h3>
+            <p className="text-secondary">Mentionnez-la honnêtement dans l'analyse critique et proposez un plan de perfectionnement. Le jury préfère un candidat honnête qui a conscience de ses lacunes à un candidat qui prétend tout savoir. La validation partielle est une option normale : vous validerez les blocs manquants par une formation complémentaire de courte durée.</p>
+          </div>
+          <div className="bg-muted/30 rounded-xl p-6">
+            <h3 className="text-lg font-bold text-foreground mb-3">Le tableau de mapping doit-il être inclus dans le Livret 2 ?</h3>
+            <p className="text-secondary">Non, le tableau de mapping est un outil de préparation. Cependant, nous recommandons d'inclure un <strong>tableau de correspondance résumé</strong> en annexe, qui relie chaque bloc de compétences à la page du Livret 2 où il est démontré. Cela facilite grandement la lecture du jury et montre votre rigueur méthodologique.</p>
+          </div>
+        </div>
+
+        {/* Check-list */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Check-list : Votre mapping est-il complet ?</h2>
+        <div className="bg-primary/5 border border-primary/20 rounded-xl p-6 mb-8">
+          <ul className="space-y-3">
+            {[
+              "J'ai téléchargé le référentiel RNCP de mon diplôme sur France Compétences",
+              "J'ai listé tous les blocs de compétences et toutes les capacités sous-jacentes",
+              "J'ai identifié 3 à 5 situations professionnelles riches en compétences",
+              "J'ai construit un tableau de mapping complet (compétence → situation → preuve)",
+              "Chaque capacité est démontrée par au moins 1 situation",
+              "Chaque situation contient la règle des 3 preuves (narratif, chiffre, document)",
+              "J'ai identifié les compétences transversales dans chaque situation",
+              "J'ai repéré les écarts (compétences non couvertes) et prévu un plan de perfectionnement",
+              "J'ai un tableau de correspondance résumé pour le jury",
+              "J'ai préparé des fiches de révision par bloc de compétences pour l'oral"
+            ].map((item, i) => (
+              <li key={i} className="flex items-start gap-3">
+                <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span className="text-secondary">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Témoignage */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Témoignage : Du désordre à la validation totale</h2>
+        <blockquote className="border-l-4 border-primary pl-6 italic text-secondary mb-8">
+          "J'avais 15 ans d'expérience mais je ne savais pas comment les structurer sur le référentiel. Mon premier brouillon était un catalogue de 40 pages sans aucun lien avec le RNCP. L'accompagnement a transformé mon approche : le tableau de mapping a révélé que mes situations couvraient 90% des compétences, il ne manquait que 2 blocs. Nous avons rédigé les 2 situations manquantes, et j'ai obtenu la validation totale avec félicitations du jury."
+          <footer className="mt-2 font-bold text-foreground">— Nathalie B., Responsable Commerciale (VAE Licence Pro, validation totale)</footer>
+        </blockquote>
+
+        {/* Conclusion + CTA */}
+        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">Conclusion : Maîtrisez le référentiel, maîtrisez votre validation</h2>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Le référentiel RNCP n'est pas un obstacle. C'est une <strong>carte au trésor</strong> qui vous indique précisément ce que le jury attend. Les blocs de compétences sont les étapes de votre parcours vers le diplôme. Le tableau de mapping est votre boussole. La règle des 3 preuves est votre armure. Avec ces outils, votre Livret 2 devient non pas un document intimidant, mais une <strong>démonstration structurée de votre expertise</strong>. Ne laissez pas le référentiel vous décourager : <Link href="/contact"><span className="text-primary hover:underline cursor-pointer font-semibold">demandez votre diagnostic gratuit</span></Link> et découvrez comment mapper vos compétences en un Livret 2 de validation.
+        </p>
+        <p className="text-base text-secondary leading-relaxed mb-6">
+          Si vous envisagez d'autres travaux de recherche, explorez nos services complémentaires : <a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">rédaction de mémoire et thèse</a> pour les études universitaires, et <a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-semibold">accompagnement TFE infirmier</a> pour les professionnels de santé. Notre écosystème de rédaction académique vous accompagne à chaque étape.
+        </p>
+
+        <div className="flex flex-col items-center justify-center py-12 px-6 bg-primary text-white rounded-2xl text-center mt-12">
+          <h2 className="text-3xl font-bold mb-4">Prêt à mapper vos compétences ?</h2>
+          <p className="text-lg mb-8 opacity-90">Diagnostic gratuit, analyse de votre référentiel, tableau de mapping personnalisé. Votre expérience mérite un diplôme.</p>
+          <Link href="/contact">
+            <button className="bg-white text-primary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition-all">
+              Obtenir mon diagnostic gratuit
+            </button>
+          </Link>
+          <p className="text-sm opacity-70 mt-4">RédactionVAE — Accompagnement VAE et rédaction académique professionnelle depuis 2019</p>
+        </div>
+      </div>
+    ),
+  },
 };

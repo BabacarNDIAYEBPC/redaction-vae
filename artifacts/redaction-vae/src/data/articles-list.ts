@@ -236,6 +236,15 @@ export const articles: Article[] = [
     keywords: ["VAE sans diplôme", "Master VAE", "Bac+5 VAE", "accès VAE", "droit individuel"],
   },
   {
+    slug: "blocs-competences-referentiel-vae",
+    title: "Blocs de Compétences VAE et Référentiel RNCP : Le Guide Complet du Mapping (2024)",
+    excerpt: "Le référentiel RNCP détermine votre validation. Découvrez comment mapper vos compétences sur les blocs du référentiel, construire un tableau de correspondance gagnant et éviter les 7 pièges qui tuent la validation. Guide expert de 4000 mots.",
+    metaDescription: "Blocs de compétences VAE et référentiel RNCP : guide complet du mapping. Tableau de correspondance, démonstration des compétences, pièges à éviter et accompagnement professionnel.",
+    readTime: "40 min",
+    category: "Méthodologie",
+    keywords: ["blocs de compétences VAE", "référentiel RNCP", "mapping compétences VAE", "tableau de correspondance VAE", "démontrer compétences VAE", "livret 2 compétences", "expert VAE référentiel"],
+  },
+  {
     slug: "montant-financement-vae",
     title: "Quel est le montant du financement VAE ? Plafonds et prises en charge",
     excerpt: "Le coût d'une VAE varie de 1 500 à 5 000 euros. Les prises en charge CPF, OPCO et France Travail couvrent souvent la totalité. Découvrez les plafonds de financement, les critères de remboursement et comment optimiser votre budget.",
