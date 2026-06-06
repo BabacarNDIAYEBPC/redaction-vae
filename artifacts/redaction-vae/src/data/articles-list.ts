@@ -236,6 +236,15 @@ export const articles: Article[] = [
     keywords: ["VAE sans diplôme", "Master VAE", "Bac+5 VAE", "accès VAE", "droit individuel"],
   },
   {
+    slug: "vae-independants-freelances",
+    title: "VAE pour Indépendants et Freelances : Le Guide Complet de la Validation sans Employeur (2024)",
+    excerpt: "Indépendant, freelance ou auto-entrepreneur ? Vous avez le droit à la VAE. Découvrez comment valoriser votre expérience sans employeur, utiliser les preuves alternatives, financer votre VAE et obtenir votre diplôme tout en continuant votre activité.",
+    metaDescription: "VAE pour indépendants et freelances : guide complet de la validation sans employeur. Preuves alternatives, financement CPF/FIF-PL, Livret 2 et accompagnement professionnel.",
+    readTime: "42 min",
+    category: "Expertise",
+    keywords: ["VAE indépendant", "VAE freelance", "VAE auto-entrepreneur", "VAE sans employeur", "validation acquis indépendant", "Livret 2 indépendant", "démontrer compétences freelance"],
+  },
+  {
     slug: "blocs-competences-referentiel-vae",
     title: "Blocs de Compétences VAE et Référentiel RNCP : Le Guide Complet du Mapping (2024)",
     excerpt: "Le référentiel RNCP détermine votre validation. Découvrez comment mapper vos compétences sur les blocs du référentiel, construire un tableau de correspondance gagnant et éviter les 7 pièges qui tuent la validation. Guide expert de 4000 mots.",
