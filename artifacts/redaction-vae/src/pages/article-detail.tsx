@@ -904,6 +904,10 @@ export default function ArticleDetail() {
     <Layout
       title={`${article.title} — Rédaction VAE`}
       description={article.metaDescription || article.excerpt}
+      articleSlug={article.slug}
+      articleCategory={article.category}
+      articleKeywords={article.keywords}
+      articleReadTime={article.readTime}
     >
       <article className="bg-background">
         {/* Header */}

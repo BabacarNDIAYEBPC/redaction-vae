@@ -3,11 +3,16 @@ import { Link, useLocation } from "wouter";
 import { motion, AnimatePresence } from "framer-motion";
 import { PenTool } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import SchemaMarkup from "@/components/SchemaMarkup";
 
 interface LayoutProps {
   children: React.ReactNode;
   title?: string;
   description?: string;
+  articleSlug?: string;
+  articleCategory?: string;
+  articleKeywords?: string[];
+  articleReadTime?: string;
 }
 
 const navLinks = [
@@ -37,12 +42,20 @@ export function InternalLinks() {
   );
 }
 
-export default function Layout({ children, title, description }: LayoutProps) {
+export default function Layout({ children, title, description, articleSlug, articleCategory, articleKeywords, articleReadTime }: LayoutProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [location] = useLocation();
 
   return (
     <div className="min-h-[100dvh] flex flex-col bg-background selection:bg-primary/20">
+      <SchemaMarkup
+        title={title}
+        description={description}
+        articleSlug={articleSlug}
+        articleCategory={articleCategory}
+        articleKeywords={articleKeywords}
+        articleReadTime={articleReadTime}
+      />
       {/* Header */}
       <header className="w-full bg-background border-b border-border/40">
         <div className="container mx-auto px-4 md:px-6 h-20 flex items-center justify-between">
