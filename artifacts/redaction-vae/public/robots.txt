@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://redactionvae.com/sitemap.xml
+Sitemap: https://redactionvae.com/sitemap.xml?v=1
