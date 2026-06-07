@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "rdok8oV9r1Bjv4YWDrk51"
@@ -78,3 +77,9 @@ id = "BFYyGHbHds77pbCzwQs4S"
 uri = "file://artifacts/redaction-vae/public/hero-team.png"
 type = "image"
 title = "hero team diverse professionals"
+
+[[outputs]]
+id = "VIhFgOhErabMeJS22bIFc"
+uri = "file://artifacts/redaction-vae/public/favicon.svg"
+type = "image"
+title = "Logo RédactionVAE"
