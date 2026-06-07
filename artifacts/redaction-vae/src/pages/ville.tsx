@@ -65,6 +65,21 @@ const internalArticles = [
     title: "Droit et Processus",
     description: "Tout savoir sur la législation, les étapes et les financements possibles.",
   },
+  {
+    slug: "blocs-competences-referentiel-vae",
+    title: "Blocs de Compétences et RNCP",
+    description: "Maîtrisez le référentiel et mappez vos compétences pour une validation totale.",
+  },
+  {
+    slug: "vae-independants-freelances",
+    title: "VAE pour Freelances",
+    description: "Indépendant ou auto-entrepreneur ? Validez votre expérience sans employeur.",
+  },
+  {
+    slug: "comment-rediger-livret-2-vae-2024",
+    title: "Guide Livret 2 2024",
+    description: "Le guide ultime de 4000 mots pour rédiger un Livret 2 de 50 à 100 pages.",
+  },
 ];
 
 export default function VillePage() {

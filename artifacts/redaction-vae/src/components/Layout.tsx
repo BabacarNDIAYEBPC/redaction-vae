@@ -182,10 +182,13 @@ export default function Layout({ children, title, description }: LayoutProps) {
             <div>
               <h4 className="font-bold mb-6 text-sm uppercase tracking-wider">Services</h4>
               <ul className="space-y-4 text-muted/70 text-sm">
-                <li><Link href="/" className="hover:text-primary transition-colors">Rédaction Livret 2</Link></li>
-                <li><Link href="/" className="hover:text-primary transition-colors">Accompagnement VAE</Link></li>
-                <li><Link href="/" className="hover:text-primary transition-colors">Diagnostic d'éligibilité</Link></li>
-                <li><Link href="/" className="hover:text-primary transition-colors">Préparation au jury</Link></li>
+                <li><Link href="/articles/redaction-livret-2" className="hover:text-primary transition-colors">Rédaction Livret 2</Link></li>
+                <li><Link href="/articles/accompagnement-vae" className="hover:text-primary transition-colors">Accompagnement VAE</Link></li>
+                <li><Link href="/contact" className="hover:text-primary transition-colors">Diagnostic d'éligibilité</Link></li>
+                <li><Link href="/articles/entretien-jury-vae" className="hover:text-primary transition-colors">Préparation au jury</Link></li>
+                <li><Link href="/articles/comment-rediger-livret-2-vae-2024" className="hover:text-primary transition-colors">Guide Livret 2 2024</Link></li>
+                <li><Link href="/articles/blocs-competences-referentiel-vae" className="hover:text-primary transition-colors">Blocs de compétences</Link></li>
+                <li><Link href="/articles/vae-independants-freelances" className="hover:text-primary transition-colors">VAE Freelance</Link></li>
               </ul>
             </div>
             
@@ -195,6 +198,10 @@ export default function Layout({ children, title, description }: LayoutProps) {
                 <li><Link href="/articles" className="hover:text-primary transition-colors">Articles & Guides</Link></li>
                 <li><Link href="/faq" className="hover:text-primary transition-colors">FAQ</Link></li>
                 <li><Link href="/contact" className="hover:text-primary transition-colors">Demander un devis</Link></li>
+                <li><Link href="/ville/paris" className="hover:text-primary transition-colors">VAE Paris</Link></li>
+                <li><Link href="/ville/lyon" className="hover:text-primary transition-colors">VAE Lyon</Link></li>
+                <li><Link href="/ville/marseille" className="hover:text-primary transition-colors">VAE Marseille</Link></li>
+                <li><Link href="/ville/toulouse" className="hover:text-primary transition-colors">VAE Toulouse</Link></li>
                 <li><a href="https://redacteurmemoire.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Rédacteur Mémoire</a></li>
                 <li><a href="https://redactiontfeinfirmier.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Rédaction TFE Infirmier</a></li>
               </ul>

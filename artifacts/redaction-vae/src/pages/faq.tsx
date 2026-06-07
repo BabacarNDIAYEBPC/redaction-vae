@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { HelpCircle, ChevronRight, MessageSquare, Search, FileText, Clock, CreditCard } from "lucide-react";
+import { HelpCircle, ChevronRight, MessageSquare, Search, FileText, Clock, CreditCard, Users, Target } from "lucide-react";
 import Layout from "@/components/Layout";
 import { Link } from "wouter";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -55,6 +55,21 @@ const faqs = [
     question: "Comment choisir son cabinet d'accompagnement ?",
     answer: "Vérifiez les certifications (Qualiopi), l'expérience spécifique du rédacteur dans votre domaine et la transparence des tarifs. Un bon cabinet doit vous proposer un diagnostic gratuit. Lisez nos critères pour <a href='/articles/cabinet-vae' class='text-primary hover:underline font-medium'>choisir votre cabinet VAE</a>.",
     icon: <Search className="w-5 h-5" />
+  },
+  {
+    question: "Puis-je faire une VAE en tant qu'indépendant ou freelance ?",
+    answer: "Oui, absolument. La VAE est un droit individuel qui s'applique à tous les travailleurs, y compris les freelances, auto-entrepreneurs et professionnels libéraux. Vous devez utiliser des preuves alternatives (contrats, factures, livrables) au lieu de l'attestation d'employeur. Découvrez notre <a href='/articles/vae-independants-freelances' class='text-primary hover:underline font-medium'>guide complet pour les indépendants</a>.",
+    icon: <Users className="w-5 h-5" />
+  },
+  {
+    question: "Comment mapper mes compétences sur le référentiel RNCP ?",
+    answer: "Le mapping est l'étape fondamentale qui garantit que votre Livret 2 couvre toutes les compétences attendues. Vous devez télécharger le référentiel de votre diplôme sur France Compétences, extraire les blocs de compétences, et construire un tableau de correspondance entre vos situations professionnelles et les capacités du référentiel. Notre <a href='/articles/blocs-competences-referentiel-vae' class='text-primary hover:underline font-medium'>guide de mapping des compétences</a> vous explique chaque étape en détail.",
+    icon: <Target className="w-5 h-5" />
+  },
+  {
+    question: "Comment rédiger un Livret 2 de 50 à 100 pages en 2024 ?",
+    answer: "La rédaction du Livret 2 exige une méthodologie précise : structure rigoureuse, vocabulaire académique, situations professionnelles détaillées avec la méthode STAR, et preuves justificatives. La nouvelle réforme VAE et le portail France VAE ont modifié certains processus. Notre <a href='/articles/comment-rediger-livret-2-vae-2024' class='text-primary hover:underline font-medium'>guide ultime de 4000 mots</a> couvre chaque étape de la rédaction avec exemples concrets et pièges à éviter.",
+    icon: <FileText className="w-5 h-5" />
   }
 ];
 
