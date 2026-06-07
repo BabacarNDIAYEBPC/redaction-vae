@@ -89,3 +89,9 @@ id = "_YSO9_uvyYQIMdGlmN9Pu"
 uri = "file://artifacts/redaction-vae/public/logo.jpg"
 type = "image"
 title = "Logo RédactionVAE (JPEG)"
+
+[[outputs]]
+id = "gdVcTckkyRd-9vfPn2ZNn"
+uri = "file://artifacts/redaction-vae/public/logo-hd.png"
+type = "image"
+title = "Logo RédactionVAE HD (PNG 2048x2048)"
