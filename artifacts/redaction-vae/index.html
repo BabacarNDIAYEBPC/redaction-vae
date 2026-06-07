@@ -21,6 +21,115 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <!-- Schema.org JSON-LD: Organization + Rating -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "RédactionVAE",
+      "alternateName": "Cabinet Rédaction VAE",
+      "url": "https://redactionvae.com",
+      "logo": "https://redactionvae.com/favicon.svg",
+      "image": "https://redactionvae.com/hero-team.png",
+      "description": "Cabinet expert en rédaction de Livret 2 VAE. Accompagnement personnalisé, validation garantie, confidentialité absolue.",
+      "foundingDate": "2019",
+      "email": "redaction@redacteurmemoire.com",
+      "telephone": "+33 6 61 95 64 95",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "FR",
+        "addressRegion": "Île-de-France",
+        "addressLocality": "Paris"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "France"
+      },
+      "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "bestRating": "5",
+        "worstRating": "1",
+        "reviewCount": "523",
+        "ratingCount": "523"
+      },
+      "sameAs": [
+        "https://redacteurmemoire.com",
+        "https://redactiontfeinfirmier.com"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services de rédaction VAE",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Rédaction de Livret 2 VAE",
+              "description": "Rédaction professionnelle de votre Livret 2 de 50 à 100 pages avec méthodologie STAR."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accompagnement VAE complet",
+              "description": "Accompagnement du Livret 1 au passage devant le jury, avec révisions illimitées."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Diagnostic d'éligibilité gratuit",
+              "description": "Analyse de votre expérience et du référentiel RNCP de votre diplôme visé."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Préparation à l'entretien jury",
+              "description": "Simulation d'entretien, fiches de révision et coaching oral."
+            }
+          }
+        ]
+      }
+    }
+    </script>
+
+    <!-- Schema.org JSON-LD: WebSite (sitelinks) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "RédactionVAE",
+      "url": "https://redactionvae.com",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://redactionvae.com/articles?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Schema.org JSON-LD: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://redactionvae.com/"
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
