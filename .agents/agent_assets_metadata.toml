@@ -83,3 +83,9 @@ id = "VIhFgOhErabMeJS22bIFc"
 uri = "file://artifacts/redaction-vae/public/favicon.svg"
 type = "image"
 title = "Logo RédactionVAE"
+
+[[outputs]]
+id = "_YSO9_uvyYQIMdGlmN9Pu"
+uri = "file://artifacts/redaction-vae/public/logo.jpg"
+type = "image"
+title = "Logo RédactionVAE (JPEG)"
